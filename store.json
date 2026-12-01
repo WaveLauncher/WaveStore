@@ -8,14 +8,15 @@
   "featured": {
     "apps": [
       {
-        "id": "org.citron.citron_emu",
-        "name": "Citron Neo",
-        "author": "citron-neo",
-        "url": "https://github.com/citron-neo/emulator",
+        "id": "com.winlator.cmod",
+        "name": "winlator",
+        "author": "coffincolors",
+        "description": "Winlator community mod",
+        "url": "https://github.com/coffincolors/winlator",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "PC Emulation"
         ],
         "screenSupport": [
           "single"
@@ -23,17 +24,18 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.citron.citron_emu/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator.cmod/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 505044
+          "downloadCount": 855825
         }
       },
       {
-        "id": "com.armsx3",
-        "name": "ARMSX3",
+        "id": "com.armsx2",
+        "name": "ARMSX2",
         "author": "ARMSX2",
-        "url": "https://github.com/ARMSX2/ARMSX3",
+        "description": "PlayStation 2 emulator",
+        "url": "https://github.com/ARMSX2/ARMSX2",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -45,21 +47,22 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx3/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx2/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 628804
+          "downloadCount": 1373027
         }
       },
       {
-        "id": "xyz.aethersx2.tturnip",
-        "name": "NetherSX2-Turnip",
-        "author": "nckstwrt",
-        "url": "https://github.com/nckstwrt/NetherSX2-Turnip",
+        "id": "app.gamenative",
+        "name": "GameNative",
+        "author": "utkarshdalal",
+        "description": "Native Windows game compatibility layer",
+        "url": "https://github.com/utkarshdalal/GameNative",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "PC Emulation"
         ],
         "screenSupport": [
           "single"
@@ -67,20 +70,55 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.tturnip/icon.png",
-        "screenshots": [],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/app.gamenative/icon.png",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/hWdBZrXcMryK6JlF1T5ac7OJMBbwxlLm-NGVnAr7BYmkW6erObCe4cRokDIXA-Uwjjxp1V3vr24p9pgjKWufIw",
+          "https://play-lh.googleusercontent.com/X_dEF6uoJFf1oXOpECEOtK-Bhh9BTC6R2NxkcCBTYhV79NWPi3CfyLRBcpX1FDnVmAKvjjO8YJFsCaqDfntCFw",
+          "https://play-lh.googleusercontent.com/pIzycIUDoJ6P4afZam25iDWnMqRaPBaQdOHfFXoAkxB_Yb3rg0eUJlZjM2rNUs2GdoFbJxaXgwLLr19UcUl7"
+        ],
         "github": {
-          "downloadCount": 235638
+          "downloadCount": 1411240
         }
       }
     ],
     "games": [
       {
-        "id": "com.rockstargames.gtactw",
-        "name": "GTA: Chinatown Wars",
-        "author": "Rockstar Games",
-        "description": "Left for dead in the worst place in America",
-        "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtactw",
+        "id": "com.doghowlgames.thronefall",
+        "name": "Thronefall",
+        "author": "Doghowl Games Ltd",
+        "description": "A strategy game without all the headache? We got you covered!",
+        "url": "https://play.google.com/store/apps/details?id=com.doghowlgames.thronefall",
+        "source": "PlayStore",
+        "free": false,
+        "categories": [
+          "Strategy"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/ah06DAA9X7IYm6SMePf4vP_q5WymyoCYorBld4BmOwIMsXqCPyvyVZBokkfNJl2JxsUtu9j0E6ADJl4jyq4KDic=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/IIz-sI0x25aIy4YmwqlNtkyfDEfcKD4GKSSTbcWjw9wJ05dhtwyMm6awzzJxTpDNbKLkekZgABLAPOlm28f6",
+          "https://play-lh.googleusercontent.com/hoemI4_BgAIkvjP8bve8Tiudfn47seOjyl4YkCCepvoqi0t_9Clor0SI4qL3cubN9pXlDNHvxaVS20tq9-sr",
+          "https://play-lh.googleusercontent.com/U6i1OkxDUKkuehPxj5z23u-lG7TaEpYwDmvjO2eMJu_ieOFEvqrtovQ4d8nnHXM9lEJ7LOqELQeMKJG0v06-"
+        ],
+        "playstore": {
+          "categories": [
+            "Strategy"
+          ],
+          "score": 4.84,
+          "downloadCount": 355917
+        }
+      },
+      {
+        "id": "air.com.ubisoft.brawl.halla.platform.fighting.action.pvp",
+        "name": "Brawlhalla",
+        "author": "Ubisoft Entertainment",
+        "description": "Smash, brawl & fight among the legends of Valhalla in this multiplayer game!",
+        "url": "https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -92,26 +130,27 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/5WerlJGlPMVxLBrGmvOIdB0d3UXiHjyX7p5ygdUMDVlesavbwBPNFLv3FzQfaYRNLm8XhRStMAH96G8fFrYOqA=s512",
+        "icon": "https://play-lh.googleusercontent.com/gVm2lQH2WRAggy2ts3tkEmXmdQGHxN4vAcYE4xnW5Vo1f2_ScIgtFeRDRIvRM5tNZ0H3dBnx8nzCkbKQqu6KHg=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/v1arwHEo8OleUP2fjy-8B_hWpKKM7Znc8O75UnXjZ83iKMepajDmQxEwBMxmpMJ93otGQi_wh1iF4A3AVW1lXPc",
-          "https://play-lh.googleusercontent.com/Ki1rWvIUw7kNrZk8JpDiXufF4XEu6C0oieoKZPjVQUtnMMAWaTj9C3d-X0hYmP34oXNbGauyIuEkLnA7LenO",
-          "https://play-lh.googleusercontent.com/eUNGJUMxvfmcnOgk2oYidWZ2IMQG15oajuMAqfu-9DD9H0RDj7WDSpJLC8TpfnHuosGX3z2ZrMYnhOsZJ9T0"
+          "https://play-lh.googleusercontent.com/x67paSLqWhGM_n1o4W5jamxiDDr6p5adFHpx8qy8WQZ0_DD-QEYt6tKQRIAKYWyztTqI8TtS0gPkwpZtJVDQhw",
+          "https://play-lh.googleusercontent.com/QxzddUhcvVHZ7K7zsutUeWM3urIeuVaFPY3J_h7kqXFsdEHVtDVe1W_zOJk3iRWdnrprNH733CFnlPKPl-kO",
+          "https://play-lh.googleusercontent.com/zbE7hq5vS1Enj9hAHCASfLCCyaZiuxy_XuACq3fAPUHFpsB35CClVsw_aLGfkdPZIUlsdnBjx90EZR_0vfPHIg"
         ],
         "playstore": {
           "categories": [
-            "Action"
+            "Action",
+            "Casual"
           ],
-          "score": 3.41,
-          "downloadCount": 17278373
+          "score": 4.4,
+          "downloadCount": 27210292
         }
       },
       {
-        "id": "com.RespectStudios.WheresSamantha",
-        "name": "Where's Samantha?",
-        "author": "ROKiT",
-        "description": "Help George as he searches for his lost love Samantha.",
-        "url": "https://play.google.com/store/apps/details?id=com.RespectStudios.WheresSamantha",
+        "id": "com.feralinteractive.alienisolation_android",
+        "name": "Alien: Isolation",
+        "author": "Feral Interactive",
+        "description": "Play two missions, then unlock the full game via a single in-app purchase.",
+        "url": "https://play.google.com/store/apps/details?id=com.feralinteractive.alienisolation_android",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -123,52 +162,19 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/ulWSqlMepH6Opxv64INomKGSMgXRyl71lBOx_ow1TrKAx_ThBK0yeXkH_a-EOLM9u9tUa653OJDus2BVXqb9Irk=s512",
+        "icon": "https://play-lh.googleusercontent.com/OIkdDJUkbrbqltPhAfpd8H40n2cRJpnq5WERJhkBCoahk2YnPfocXASayTu813RAetZv8UwZlkSaWk3JdMLQXw=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/rPmaAWjVj8dyTCaNOQA9dIKfj28AZILYcTUjMbXG-FWe0MqQoGf_3Hn7HrPU7b1tU-qrhhiwYvBNcu2A1SX_",
-          "https://play-lh.googleusercontent.com/1IYGoVw3b_Q6uyTz9quRWdW9AKl3jqEW_2YbpQwFCoN02bY8F1axUNX3z13zddeDJuZpEmNVnaf-uNxt4M1V",
-          "https://play-lh.googleusercontent.com/yOPlVkDsnuZGo6kprG4bcWx6XeFkOy-bB2EFKzwcP0nTYbei4NCtxH6tIzm_P7MqjUOIRMjFTuhzcG3Oz87X"
+          "https://play-lh.googleusercontent.com/mTx6oYP5pkwqgDRxvStZ737EqlhElaMCSAtoRMYHg0Ha7KY1RTcglyatjx9FhUX8Wgr19kSwH26nN1mGbbD4wg",
+          "https://play-lh.googleusercontent.com/e1gO47O4o6OoLYf9_0pwTjoxqd6og85TOH8wcrU_XZiZLTACHcfuMd5G3BPAp0TrSgEk9kXkUTC5vj5Oqo0e3Nc",
+          "https://play-lh.googleusercontent.com/KOQ9FdElfD-5aYC35CPcxDDspuYsopgl2Oo6CAPZg36Iv9t92N1YYcXk2kDpwrZ_Ku2NxdnnRLc-dfX1y26hIg"
         ],
         "playstore": {
           "categories": [
             "Adventure",
-            "Action",
-            "Casual"
+            "Action"
           ],
-          "score": 3.97,
-          "downloadCount": 1066879
-        }
-      },
-      {
-        "id": "com.FDGEntertainment.Oceanhorn.gp",
-        "name": "Oceanhorn ™",
-        "author": "FDG Entertainment GmbH & Co.KG",
-        "description": "SET SAIL AND EMBARK ON AN EPIC JOURNEY",
-        "url": "https://play.google.com/store/apps/details?id=com.FDGEntertainment.Oceanhorn.gp",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Role Playing"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/NSke_1fm-TFoVueGdqb9cOEGxsfCJbiApRMSut1PnJbfVEQo2zlnB52qwn8CMzd4Ja5SMJKUfp1vTRqUymxRrg=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/1W3oXhIJhZtB5YjxAPCvOb_G08QqEOiNbfQj6ClavQhS1GsN9nk_jxtHvvyjGg4tZhSM9Y2s9IEcEenEfavSROs",
-          "https://play-lh.googleusercontent.com/ASgtDo_6WQdvy5QF6PSw47ae3v0kxqxSAbcyDkK9Cxf0451J7A4d8eROeQv0Dv_IQ76_8pOH9H46wOFyAgHPOA",
-          "https://play-lh.googleusercontent.com/meblrkGhKUJ9P7KrGEAbLCHyVoGeB2VJHFfMJ1ecZVg-RFCgr2pYzfg2LYQ53YV52PNIL0QJbArhi6hlVzMIGg"
-        ],
-        "playstore": {
-          "categories": [
-            "Role Playing",
-            "Casual"
-          ],
-          "score": 3.47,
-          "downloadCount": 10853251
+          "score": 4.02,
+          "downloadCount": 832023
         }
       }
     ]
