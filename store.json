@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T17:16:36Z",
+  "generatedAt": "2026-12-07T17:23:04Z",
   "counts": {
     "apps": 78,
     "games": 191
@@ -27,7 +27,7 @@
         "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator.cmod/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 855825
+          "downloadCount": 877848
         }
       },
       {
@@ -50,7 +50,7 @@
         "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx2/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 2995422
+          "downloadCount": 1725108
         }
       },
       {
@@ -77,7 +77,7 @@
           "https://play-lh.googleusercontent.com/pIzycIUDoJ6P4afZam25iDWnMqRaPBaQdOHfFXoAkxB_Yb3rg0eUJlZjM2rNUs2GdoFbJxaXgwLLr19UcUl7"
         ],
         "github": {
-          "downloadCount": 1411240
+          "downloadCount": 1570326
         }
       }
     ],
