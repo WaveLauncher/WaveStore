@@ -1,4 +1,4 @@
-"""Pick the weekly featured apps and games into store.json.
+"""Pick the featured apps and games into store.json.
 
 Writes the whole entry, not the id, so a client reads the front page out of the
 featured block alone. build_store.py keeps the selection across a rebuild.
@@ -41,7 +41,7 @@ def pick_games(pool, exclude):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Pick the weekly featured apps and games.")
+    parser = argparse.ArgumentParser(description="Pick the featured apps and games.")
     parser.add_argument("--dry-run", action="store_true", help="print the selection and write nothing")
     args = parser.parse_args()
 

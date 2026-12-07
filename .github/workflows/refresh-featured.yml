@@ -2,8 +2,8 @@ name: Refresh the featured list
 
 on:
   schedule:
-    # Monday 12:00 UTC. GitHub runs a cron late when its queue is busy.
-    - cron: "0 12 * * 1"
+    # at 12:00 PM, every 2 days, between day 1 and 31 of the month
+    - cron: "0 12 1-31/2 * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
         run: python3 scripts/build_store.py
 
       # The picker uses the standard library only, so nothing is installed.
-      - name: Pick the week
+      - name: Pick the featured entries
         run: python3 scripts/pick_featured.py
 
       - name: Commit
