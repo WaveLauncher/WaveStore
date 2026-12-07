@@ -1,0 +1,23 @@
+{
+  "id": "org.tvp.kirikiri2_yuri_debloated_10309",
+  "name": "Kirikiroid2 Debloated",
+  "author": "enaix",
+  "description": "KiriKiri visual novel engine player without adware",
+  "url": "https://github.com/enaix/Kirikiroid2-debloated",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 48944
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dev.lemon.lemon_emulator",
+  "name": "Lemon",
+  "author": "Ghael-V",
+  "description": "Nintendo Switch emulator for Adreno GPUs",
+  "url": "https://github.com/Ghael-V/Lemon-Project",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 62055
+  }
+}

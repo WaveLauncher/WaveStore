@@ -1,0 +1,23 @@
+{
+  "id": "org.retroshelf.app",
+  "name": "retroshelf",
+  "author": "retroshelf-org",
+  "description": "Logs emulator sessions and uploads them to a retroshelf profile",
+  "url": "https://github.com/retroshelf-org/android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Utilities"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 1465
+  }
+}

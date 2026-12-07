@@ -1,0 +1,23 @@
+{
+  "id": "com.limelight.qiin",
+  "name": "Moonlight V+",
+  "author": "qiin2333",
+  "description": "Game streaming client (Moonlight fork)",
+  "url": "https://github.com/qiin2333/moonlight-vplus",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Streaming"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 429677
+  }
+}

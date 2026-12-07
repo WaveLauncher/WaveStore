@@ -1,0 +1,24 @@
+{
+  "id": "dev.igawa6.edenduo",
+  "name": "Eden Duo",
+  "author": "igawa6",
+  "description": "Nintendo Switch emulator with live companion screens",
+  "url": "https://github.com/igawa6/eden-duo",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single",
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 49472
+  }
+}

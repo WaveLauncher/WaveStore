@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-17T12:42:12Z",
+  "generatedAt": "2026-12-07T17:16:36Z",
   "counts": {
-    "apps": 70,
+    "apps": 78,
     "games": 191
   },
   "featured": {
@@ -50,7 +50,7 @@
         "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx2/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 1373027
+          "downloadCount": 2995422
         }
       },
       {
@@ -204,7 +204,7 @@
         "https://play-lh.googleusercontent.com/KiQHIPbxpc7lVSX8kQ6eiKJ4CCrVVnbDPTtBB3n3f5EXpGk2wK6GwNIp8IZN8nE4C-9IuyitE7NBI6zQNBnTaw"
       ],
       "github": {
-        "downloadCount": 770521
+        "downloadCount": 808183
       }
     },
     {
@@ -231,7 +231,7 @@
         "https://play-lh.googleusercontent.com/pIzycIUDoJ6P4afZam25iDWnMqRaPBaQdOHfFXoAkxB_Yb3rg0eUJlZjM2rNUs2GdoFbJxaXgwLLr19UcUl7"
       ],
       "github": {
-        "downloadCount": 1411240
+        "downloadCount": 1570326
       }
     },
     {
@@ -254,7 +254,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/app.nanostack.pixelguide/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 162387
+        "downloadCount": 206308
       }
     },
     {
@@ -277,7 +277,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx2/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1373027
+        "downloadCount": 1725108
       }
     },
     {
@@ -299,7 +299,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx3/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 628804
+        "downloadCount": 857084
       }
     },
     {
@@ -321,7 +321,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.aure.clustertune/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 290641
+        "downloadCount": 352492
       }
     },
     {
@@ -343,7 +343,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.droiddeck.launcher/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1077330
+        "downloadCount": 2312373
       }
     },
     {
@@ -365,7 +365,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.emulnk/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 12165
+        "downloadCount": 14201
       }
     },
     {
@@ -392,7 +392,7 @@
         "https://play-lh.googleusercontent.com/iV6YtFr9g4wcTsk1IOXZ5N0t_wjGxYXolHgAnvdYmTFqM9IHTbHCwRiG7zsRu614yJlZ5UBKew71aR73y_L1"
       ],
       "github": {
-        "downloadCount": 911521
+        "downloadCount": 974228
       }
     },
     {
@@ -415,7 +415,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.github.catfriend1.syncthingfork/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1355103
+        "downloadCount": 1585683
       }
     },
     {
@@ -461,7 +461,30 @@
         "https://play-lh.googleusercontent.com/HjSIkePiTA3T1DznNTWzRlAHRzX1TkLDshTm_zEtv3twGrQ2qGUhxeEch5DIpimYEBUU4WTVM2mtuwiqS4MyJw"
       ],
       "github": {
-        "downloadCount": 212754
+        "downloadCount": 257911
+      }
+    },
+    {
+      "id": "com.joeysretro.joey64",
+      "name": "Joey64",
+      "author": "JoeysRetroHandhelds",
+      "description": "Nintendo 64 emulator for Android handhelds",
+      "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.joeysretro.joey64/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 4907
       }
     },
     {
@@ -483,7 +506,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.kei.pulse/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 24227
+        "downloadCount": 39345
       }
     },
     {
@@ -510,7 +533,7 @@
         "https://play-lh.googleusercontent.com/xLC24SdUECeMZPvSlIQ5_k6RLjRsMUZzXZB-_9-KoYlHhi7e5Tog08Qw2LrElXk3SGPE869SLlOrHla5SR3IBQ"
       ],
       "github": {
-        "downloadCount": 1223615
+        "downloadCount": 1302693
       }
     },
     {
@@ -533,7 +556,30 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.limelight.noir/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 644865
+        "downloadCount": 687905
+      }
+    },
+    {
+      "id": "com.limelight.qiin",
+      "name": "Moonlight V+",
+      "author": "qiin2333",
+      "description": "Game streaming client (Moonlight fork)",
+      "url": "https://github.com/qiin2333/moonlight-vplus",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Streaming"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.limelight.qiin/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 429677
       }
     },
     {
@@ -552,10 +598,10 @@
       "platformSupport": [
         "android"
       ],
-      "icon": null,
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.med.sleepmanager/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 133095
+        "downloadCount": 335780
       }
     },
     {
@@ -578,7 +624,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.moonbench.bifrost/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 131952
+        "downloadCount": 142349
       }
     },
     {
@@ -600,7 +646,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.nanodata.armsx/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 500200
+        "downloadCount": 770773
       }
     },
     {
@@ -712,7 +758,7 @@
         "https://play-lh.googleusercontent.com/oNI5d2PW7wTN8cptaJTSesMNJFcBTQbumTAbrv0IOw3mYo4nabzQU8K2YycfcQ0e6cAsR8RGg6Gws7yjFT-04g"
       ],
       "github": {
-        "downloadCount": 97235
+        "downloadCount": 105744
       }
     },
     {
@@ -735,7 +781,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.quantumsoul.esde_android/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 62275
+        "downloadCount": 65770
       }
     },
     {
@@ -757,7 +803,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.raofflineproxy/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 140380
+        "downloadCount": 181554
       }
     },
     {
@@ -799,7 +845,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.rfandango.haku_x/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 195186
+        "downloadCount": 321221
       }
     },
     {
@@ -822,7 +868,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.stormpanda.betterdualscreenassistant/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 329
+        "downloadCount": 11456
       }
     },
     {
@@ -845,7 +891,30 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.termux/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 10951194
+        "downloadCount": 11740315
+      }
+    },
+    {
+      "id": "com.twinlore.app",
+      "name": "Game Twin",
+      "author": "alpha-minus",
+      "description": "Second-screen companion for guides, maps, and checklists",
+      "url": "https://github.com/alpha-minus/game-twin",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Utilities"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.twinlore.app/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 12324
       }
     },
     {
@@ -919,7 +988,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 16514096
+        "downloadCount": 17461241
       }
     },
     {
@@ -942,7 +1011,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator.cmod/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 855825
+        "downloadCount": 877848
       }
     },
     {
@@ -965,7 +1034,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator.ludashi/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1630961
+        "downloadCount": 1846740
       }
     },
     {
@@ -988,7 +1057,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/de.langerhans.odintools/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 119753
+        "downloadCount": 125133
       }
     },
     {
@@ -1008,7 +1077,7 @@
       "platformSupport": [
         "android"
       ],
-      "icon": null,
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/html/dev.eden.eden_emulator/icon.png",
       "screenshots": []
     },
     {
@@ -1032,6 +1101,76 @@
       "screenshots": []
     },
     {
+      "id": "dev.igawa6.edenduo",
+      "name": "Eden Duo",
+      "author": "igawa6",
+      "description": "Nintendo Switch emulator with live companion screens",
+      "url": "https://github.com/igawa6/eden-duo",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single",
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.igawa6.edenduo/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 49472
+      }
+    },
+    {
+      "id": "dev.lemon.lemon_emulator",
+      "name": "Lemon",
+      "author": "Ghael-V",
+      "description": "Nintendo Switch emulator for Adreno GPUs",
+      "url": "https://github.com/Ghael-V/Lemon-Project",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.lemon.lemon_emulator/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 62055
+      }
+    },
+    {
+      "id": "dev.nxnative.android.peanuts",
+      "name": "Peanuts Native",
+      "author": "igawa6",
+      "description": "Nintendo Switch emulator for dual-screen handhelds",
+      "url": "https://github.com/igawa6/peanuts-native",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.nxnative.android.peanuts/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 12558867
+      }
+    },
+    {
       "id": "dev.questheld.host.pacing",
       "name": "Amaterasu",
       "author": "VishantEXE",
@@ -1049,7 +1188,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.questheld.host.pacing/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 206
+      }
     },
     {
       "id": "emu.x360mobile.com",
@@ -1070,7 +1212,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/emu.x360mobile.com/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 580011
+        "downloadCount": 728409
       }
     },
     {
@@ -1093,7 +1235,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/gamehub.lite/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1562987
+        "downloadCount": 1746080
       }
     },
     {
@@ -1116,7 +1258,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/info.cemu.cemu/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 2919983
+        "downloadCount": 2995422
       }
     },
     {
@@ -1137,7 +1279,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/info.cemu.cemuplus/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 6834
+      }
     },
     {
       "id": "io.github.dakingeman.inlay",
@@ -1157,7 +1302,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.github.dakingeman.inlay/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 1112
+      }
     },
     {
       "id": "io.github.gopher64.gopher64",
@@ -1178,7 +1326,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.github.gopher64.gopher64/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 308897
+        "downloadCount": 372947
       }
     },
     {
@@ -1200,7 +1348,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.navivani.swiff/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 54113
+        "downloadCount": 64537
       }
     },
     {
@@ -1223,7 +1371,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.wip.pico8/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 72084
+        "downloadCount": 77305
       }
     },
     {
@@ -1250,7 +1398,7 @@
         "https://play-lh.googleusercontent.com/EU7mFatA6B3v5TZ6EMCYtB3EEuqsn7iOimZih5ZhyTSmvLRnZOsah3EyFnQ6CPDDoDbDD5mmp2cZpoKWN4PoMQ"
       ],
       "github": {
-        "downloadCount": 60659
+        "downloadCount": 75107
       }
     },
     {
@@ -1273,7 +1421,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/jr.brian.home/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 84750
+        "downloadCount": 115515
       }
     },
     {
@@ -1295,7 +1443,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/local.nova.diagnostic/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 6909
+        "downloadCount": 8773
       }
     },
     {
@@ -1322,7 +1470,7 @@
         "https://play-lh.googleusercontent.com/U4Cui-2RqXRBqFtD5JuZlIh7SAUTKjCOT8jIRVcSCKXdK4cNdA9B4DWrwbfepJG2OW29ndodhHqlIuzsDjp0vg"
       ],
       "github": {
-        "downloadCount": 1010521
+        "downloadCount": 1100781
       }
     },
     {
@@ -1345,7 +1493,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/me.magnum.melonds.nightly/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1010521
+        "downloadCount": 1100781
       }
     },
     {
@@ -1368,7 +1516,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/me.magnum.melondualds/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 2039375
+        "downloadCount": 2448043
       }
     },
     {
@@ -1391,7 +1539,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/net.rpcsx/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 862516
+        "downloadCount": 882307
       }
     },
     {
@@ -1414,7 +1562,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.azahar_emu.azahar/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 8952060
+        "downloadCount": 9809575
       }
     },
     {
@@ -1437,7 +1585,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.citra.emu/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 9880983
+        "downloadCount": 9972969
       }
     },
     {
@@ -1502,7 +1650,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.force9.starboard/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 31864
+        "downloadCount": 44239
       }
     },
     {
@@ -1556,7 +1704,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.padboard.keyboard/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 24
+        "downloadCount": 153
       }
     },
     {
@@ -1579,7 +1727,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.pkforge.app/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 81498
+        "downloadCount": 123703
       }
     },
     {
@@ -1603,6 +1751,29 @@
       "screenshots": []
     },
     {
+      "id": "org.retroshelf.app",
+      "name": "retroshelf",
+      "author": "retroshelf-org",
+      "description": "Logs emulator sessions and uploads them to a retroshelf profile",
+      "url": "https://github.com/retroshelf-org/android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Utilities"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.retroshelf.app/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 1465
+      }
+    },
+    {
       "id": "org.scummvm.scummvm",
       "name": "ScummVM",
       "author": "ScummVM",
@@ -1621,6 +1792,29 @@
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/html/org.scummvm.scummvm/icon.png",
       "screenshots": []
+    },
+    {
+      "id": "org.tvp.kirikiri2_yuri_debloated_10309",
+      "name": "Kirikiroid2 Debloated",
+      "author": "enaix",
+      "description": "KiriKiri visual novel engine player without adware",
+      "url": "https://github.com/enaix/Kirikiroid2-debloated",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.tvp.kirikiri2_yuri_debloated_10309/icon.png",
+      "screenshots": [],
+      "github": {
+        "downloadCount": 48944
+      }
     },
     {
       "id": "org.videolan.vlc",
@@ -1673,7 +1867,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.vita3k.emulator/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1465475
+        "downloadCount": 2206102
       }
     },
     {
@@ -1695,7 +1889,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/pup.app.mimir/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 33695
+        "downloadCount": 297248
       }
     },
     {
@@ -1748,7 +1942,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xendroid.compose/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 231013
+        "downloadCount": 305169
       }
     },
     {
@@ -1771,7 +1965,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.android/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 3589182
+        "downloadCount": 3789877
       }
     },
     {
@@ -1793,7 +1987,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.tturnip/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 235638
+        "downloadCount": 257889
       }
     },
     {
@@ -1816,7 +2010,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.blacksheep.mjolnir/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 66868
+        "downloadCount": 72523
       }
     }
   ],
@@ -2701,7 +2895,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.acpc.port/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 2502
+        "downloadCount": 6126
       }
     },
     {
@@ -2753,7 +2947,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.aidrum.peggle/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 5309
+      }
     },
     {
       "id": "com.alikestudio.AOYgame",
@@ -2901,7 +3098,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.ast.ut99/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 4566
+      }
     },
     {
       "id": "com.atomrpg.trudograd_mobile",
@@ -2954,7 +3154,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.aure.banjorecomp/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 18301
+        "downloadCount": 23548
       }
     },
     {
@@ -3074,7 +3274,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.birabittoh.eternalsonata/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 11994
+        "downloadCount": 23260
       }
     },
     {
@@ -3097,7 +3297,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.blacklabelhq.sotn/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 6388
+        "downloadCount": 10536
       }
     },
     {
@@ -3279,7 +3479,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.capcom.regaiden/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 3777
+        "downloadCount": 6055
       }
     },
     {
@@ -3492,7 +3692,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.ctrnative/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 18899
+        "downloadCount": 24678
       }
     },
     {
@@ -3577,7 +3777,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.dishii.zelda3/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 17544
+        "downloadCount": 20512
       }
     },
     {
@@ -4040,7 +4240,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.goemon64.recomp/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 4919
+        "downloadCount": 6010
       }
     },
     {
@@ -4125,7 +4325,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.halo.decomp/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 11156
+        "downloadCount": 28658
       }
     },
     {
@@ -4401,7 +4601,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.izzy.kart/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 60223
+        "downloadCount": 71666
       }
     },
     {
@@ -4424,7 +4624,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.jrickey.battleship/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 68490
+        "downloadCount": 81000
       }
     },
     {
@@ -4445,7 +4645,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.karin.idTech4Amm/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 177412
+      }
     },
     {
       "id": "com.kitkagames.fallbuddies",
@@ -4595,7 +4798,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.linkzenic.soh/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 13167
+        "downloadCount": 37898
       }
     },
     {
@@ -4618,7 +4821,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.lv4games.castlevaniarevamped/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 5790
+        "downloadCount": 6799
       }
     },
     {
@@ -4674,7 +4877,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.maniscat2.sm64coopdx/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 507856
+        "downloadCount": 535546
       }
     },
     {
@@ -4792,7 +4995,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.mircowuffwuff.smb1r/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 93740
+        "downloadCount": 102411
       }
     },
     {
@@ -5043,7 +5246,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.nfsmw.android/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 103778
+        "downloadCount": 164876
       }
     },
     {
@@ -5981,7 +6184,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.rocketret.rocketr/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1969
+        "downloadCount": 3450
       }
     },
     {
@@ -6474,10 +6677,10 @@
       "platformSupport": [
         "android"
       ],
-      "icon": null,
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.starfox.enhanced/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 11981
+        "downloadCount": 24212
       }
     },
     {
@@ -6500,7 +6703,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.starship.android/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 6424
+        "downloadCount": 9100
       }
     },
     {
@@ -6713,7 +6916,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.theboisclub.pokemonred/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1370498
+        "downloadCount": 1542083
       }
     },
     {
@@ -7149,7 +7352,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/dev.kartpad.android/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 70936
+        "downloadCount": 119597
       }
     },
     {
@@ -7172,7 +7375,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/dev.nfs3hp.port/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1015
+        "downloadCount": 2254
       }
     },
     {
@@ -7195,7 +7398,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/dev.picori.tmc/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 12578
+        "downloadCount": 26602
       }
     },
     {
@@ -7218,7 +7421,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/dev.twilitrealm.dusk/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1423425
+        "downloadCount": 1655712
       }
     },
     {
@@ -7241,7 +7444,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/io.github.hm64recomp/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 3954
+        "downloadCount": 5159
       }
     },
     {
@@ -7264,7 +7467,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/io.github.matteo842.crashlauncher.runtime/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 52934
+        "downloadCount": 89813
       }
     },
     {
@@ -7287,7 +7490,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/io.github.raposomiguel50.systemshock/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 727
+        "downloadCount": 1303
       }
     },
     {
@@ -7310,7 +7513,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/io.github.zelda64recomp/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 5222
+        "downloadCount": 10759
       }
     },
     {
@@ -7398,7 +7601,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/org.eukaryot.sonic3air/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 1878220
+        "downloadCount": 1974586
       }
     },
     {
@@ -7453,7 +7656,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/org.opennectar/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 27191
+        "downloadCount": 45942
       }
     },
     {
@@ -7507,7 +7710,7 @@
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/org.wwhdrecomp.app/icon.png",
       "screenshots": [],
       "github": {
-        "downloadCount": 22048
+        "downloadCount": 41758
       }
     },
     {
@@ -7560,7 +7763,10 @@
         "android"
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/su.xash.engine/icon.png",
-      "screenshots": []
+      "screenshots": [],
+      "github": {
+        "downloadCount": 8152
+      }
     }
   ]
 }

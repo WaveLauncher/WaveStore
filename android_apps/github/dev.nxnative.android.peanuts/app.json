@@ -1,0 +1,23 @@
+{
+  "id": "dev.nxnative.android.peanuts",
+  "name": "Peanuts Native",
+  "author": "igawa6",
+  "description": "Nintendo Switch emulator for dual-screen handhelds",
+  "url": "https://github.com/igawa6/peanuts-native",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 12558867
+  }
+}

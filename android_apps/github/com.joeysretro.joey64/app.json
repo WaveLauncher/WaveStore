@@ -1,0 +1,23 @@
+{
+  "id": "com.joeysretro.joey64",
+  "name": "Joey64",
+  "author": "JoeysRetroHandhelds",
+  "description": "Nintendo 64 emulator for Android handhelds",
+  "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 4907
+  }
+}

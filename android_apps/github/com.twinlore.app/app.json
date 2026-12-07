@@ -1,0 +1,23 @@
+{
+  "id": "com.twinlore.app",
+  "name": "Game Twin",
+  "author": "alpha-minus",
+  "description": "Second-screen companion for guides, maps, and checklists",
+  "url": "https://github.com/alpha-minus/game-twin",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Utilities"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 12324
+  }
+}
