@@ -8,34 +8,34 @@
   "featured": {
     "apps": [
       {
-        "id": "com.winlator.cmod",
-        "name": "winlator",
-        "author": "coffincolors",
-        "description": "Winlator community mod",
-        "url": "https://github.com/coffincolors/winlator",
+        "id": "jr.brian.home",
+        "name": "Jarngreipr",
+        "author": "BrianJr03",
+        "description": "LG V60 dual-screen utility",
+        "url": "https://github.com/BrianJr03/Jarngreipr",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "PC Emulation"
+          "Utilities"
         ],
         "screenSupport": [
-          "single"
+          "dual"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.winlator.cmod/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/jr.brian.home/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 877848
+          "downloadCount": 115515
         }
       },
       {
-        "id": "com.armsx2",
-        "name": "ARMSX2",
-        "author": "ARMSX2",
-        "description": "PlayStation 2 emulator",
-        "url": "https://github.com/ARMSX2/ARMSX2",
+        "id": "com.joeysretro.joey64",
+        "name": "Joey64",
+        "author": "JoeysRetroHandhelds",
+        "description": "Nintendo 64 emulator for Android handhelds",
+        "url": "https://github.com/JoeysRetroHandhelds/Joey64",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -47,22 +47,21 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.armsx2/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.joeysretro.joey64/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 1725108
+          "downloadCount": 4907
         }
       },
       {
-        "id": "app.gamenative",
-        "name": "GameNative",
-        "author": "utkarshdalal",
-        "description": "Native Windows game compatibility layer",
-        "url": "https://github.com/utkarshdalal/GameNative",
+        "id": "com.med.sleepmanager",
+        "name": "Sleepmanager",
+        "author": "Baggio94",
+        "url": "https://github.com/Baggio94/SleepManager",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "PC Emulation"
+          "Utilities"
         ],
         "screenSupport": [
           "single"
@@ -70,57 +69,22 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/app.gamenative/icon.png",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/hWdBZrXcMryK6JlF1T5ac7OJMBbwxlLm-NGVnAr7BYmkW6erObCe4cRokDIXA-Uwjjxp1V3vr24p9pgjKWufIw",
-          "https://play-lh.googleusercontent.com/X_dEF6uoJFf1oXOpECEOtK-Bhh9BTC6R2NxkcCBTYhV79NWPi3CfyLRBcpX1FDnVmAKvjjO8YJFsCaqDfntCFw",
-          "https://play-lh.googleusercontent.com/pIzycIUDoJ6P4afZam25iDWnMqRaPBaQdOHfFXoAkxB_Yb3rg0eUJlZjM2rNUs2GdoFbJxaXgwLLr19UcUl7"
-        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.med.sleepmanager/icon.png",
+        "screenshots": [],
         "github": {
-          "downloadCount": 1570326
+          "downloadCount": 335780
         }
       }
     ],
     "games": [
       {
-        "id": "com.doghowlgames.thronefall",
-        "name": "Thronefall",
-        "author": "Doghowl Games Ltd",
-        "description": "A strategy game without all the headache? We got you covered!",
-        "url": "https://play.google.com/store/apps/details?id=com.doghowlgames.thronefall",
+        "id": "com.humblebundle.wizardoflegend",
+        "name": "Wizard of Legend",
+        "author": "Balor Games",
+        "description": "Fast paced dungeon crawler with rogue-like elements",
+        "url": "https://play.google.com/store/apps/details?id=com.humblebundle.wizardoflegend",
         "source": "PlayStore",
         "free": false,
-        "categories": [
-          "Strategy"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/ah06DAA9X7IYm6SMePf4vP_q5WymyoCYorBld4BmOwIMsXqCPyvyVZBokkfNJl2JxsUtu9j0E6ADJl4jyq4KDic=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/IIz-sI0x25aIy4YmwqlNtkyfDEfcKD4GKSSTbcWjw9wJ05dhtwyMm6awzzJxTpDNbKLkekZgABLAPOlm28f6",
-          "https://play-lh.googleusercontent.com/hoemI4_BgAIkvjP8bve8Tiudfn47seOjyl4YkCCepvoqi0t_9Clor0SI4qL3cubN9pXlDNHvxaVS20tq9-sr",
-          "https://play-lh.googleusercontent.com/U6i1OkxDUKkuehPxj5z23u-lG7TaEpYwDmvjO2eMJu_ieOFEvqrtovQ4d8nnHXM9lEJ7LOqELQeMKJG0v06-"
-        ],
-        "playstore": {
-          "categories": [
-            "Strategy"
-          ],
-          "score": 4.84,
-          "downloadCount": 355917
-        }
-      },
-      {
-        "id": "air.com.ubisoft.brawl.halla.platform.fighting.action.pvp",
-        "name": "Brawlhalla",
-        "author": "Ubisoft Entertainment",
-        "description": "Smash, brawl & fight among the legends of Valhalla in this multiplayer game!",
-        "url": "https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp",
-        "source": "PlayStore",
-        "free": true,
         "categories": [
           "Action"
         ],
@@ -130,29 +94,59 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/gVm2lQH2WRAggy2ts3tkEmXmdQGHxN4vAcYE4xnW5Vo1f2_ScIgtFeRDRIvRM5tNZ0H3dBnx8nzCkbKQqu6KHg=s512",
+        "icon": "https://play-lh.googleusercontent.com/TX83xwM-LmI-uDXMHW8va3SEDMmIyd1OqlAQNxnnrt8a1JqTPgK96aM72MWYerZrg9carSswgMapYVv7ro5Jfzo=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/x67paSLqWhGM_n1o4W5jamxiDDr6p5adFHpx8qy8WQZ0_DD-QEYt6tKQRIAKYWyztTqI8TtS0gPkwpZtJVDQhw",
-          "https://play-lh.googleusercontent.com/QxzddUhcvVHZ7K7zsutUeWM3urIeuVaFPY3J_h7kqXFsdEHVtDVe1W_zOJk3iRWdnrprNH733CFnlPKPl-kO",
-          "https://play-lh.googleusercontent.com/zbE7hq5vS1Enj9hAHCASfLCCyaZiuxy_XuACq3fAPUHFpsB35CClVsw_aLGfkdPZIUlsdnBjx90EZR_0vfPHIg"
+          "https://play-lh.googleusercontent.com/BVdYCoNqn6Rxwvfc9PvV4NJs6DoFOR-RDuwvvBVNJs5tkZ5P1sErtm28rWMT1NAu5L89F2tajilGFm6I5vTPmQ",
+          "https://play-lh.googleusercontent.com/aKPCipcA8BNvB8vhigTeU3n0Y3vE4ekcl0EKPnqEMZq9NswMg5o1mRE48nPh96zmOz61EaIEHf85XD86Xj2gFw",
+          "https://play-lh.googleusercontent.com/aDWqlVDUQglWYDBHUOfi3RhOzbSlLf-oHygjKttBQ28fJBSkVYF58E3lPFmktA_ZnpoVYpmxhlrM5EC3vr1wX5g"
         ],
         "playstore": {
           "categories": [
-            "Action",
-            "Casual"
+            "Action"
           ],
-          "score": 4.4,
-          "downloadCount": 27210292
+          "score": 3.97,
+          "downloadCount": 13764
         }
       },
       {
-        "id": "com.feralinteractive.alienisolation_android",
-        "name": "Alien: Isolation",
-        "author": "Feral Interactive",
-        "description": "Play two missions, then unlock the full game via a single in-app purchase.",
-        "url": "https://play.google.com/store/apps/details?id=com.feralinteractive.alienisolation_android",
+        "id": "com.carxtech.rally",
+        "name": "CarX Rally",
+        "author": "CarX Technologies",
+        "description": "Win all stages of the Rally Championship and become a Legend",
+        "url": "https://play.google.com/store/apps/details?id=com.carxtech.rally",
         "source": "PlayStore",
         "free": true,
+        "categories": [
+          "Racing"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/0nEKeYBUICZb5YkaiKF2VK5W3kheCerppClJ1n0XH6-iHOYqo-BuW4w6R5_HwBtj9BU8Br82zOtGHf1CBReg=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/wd2r1P_o2PMgDhPWFPpjHkwHIaFHuAWzQsiljexwOFYN1XQ2Go6yc-jF6EewZQ8CqPZl-fpdSvLiUMzOQQuHfg",
+          "https://play-lh.googleusercontent.com/qtV0G8ZqBnC_6CkdOiLrglSdcBnZeb7pkL2gGX7sDmwQ59_lxppmQsv0GOaP4-qe6CmAY9fsiMAfafZE8Z3eOGk",
+          "https://play-lh.googleusercontent.com/33B2QGWOuqOCRTYglpxbnq1kvZdDb9uaFIJXGEJjiEc2lEUVFd3zUBwb_6g8PXROCEnRFdW1JK4KE4fmLOv9SDo"
+        ],
+        "playstore": {
+          "categories": [
+            "Racing"
+          ],
+          "score": 4.01,
+          "downloadCount": 30285018
+        }
+      },
+      {
+        "id": "com.playdead.limbo.full",
+        "name": "LIMBO",
+        "author": "Playdead",
+        "description": "Uncertain of his sister's fate, a boy enters LIMBO.",
+        "url": "https://play.google.com/store/apps/details?id=com.playdead.limbo.full",
+        "source": "PlayStore",
+        "free": false,
         "categories": [
           "Adventure"
         ],
@@ -162,19 +156,20 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/OIkdDJUkbrbqltPhAfpd8H40n2cRJpnq5WERJhkBCoahk2YnPfocXASayTu813RAetZv8UwZlkSaWk3JdMLQXw=s512",
+        "icon": "https://play-lh.googleusercontent.com/Lo7w-w7NzCvSxNcPTxhDplX4gq_QCmr5ycjnSKqjD_YH2FAi_NnJOKCjbCLt9rBZ5uywopxFRgORchf8iMpUUHM=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/mTx6oYP5pkwqgDRxvStZ737EqlhElaMCSAtoRMYHg0Ha7KY1RTcglyatjx9FhUX8Wgr19kSwH26nN1mGbbD4wg",
-          "https://play-lh.googleusercontent.com/e1gO47O4o6OoLYf9_0pwTjoxqd6og85TOH8wcrU_XZiZLTACHcfuMd5G3BPAp0TrSgEk9kXkUTC5vj5Oqo0e3Nc",
-          "https://play-lh.googleusercontent.com/KOQ9FdElfD-5aYC35CPcxDDspuYsopgl2Oo6CAPZg36Iv9t92N1YYcXk2kDpwrZ_Ku2NxdnnRLc-dfX1y26hIg"
+          "https://play-lh.googleusercontent.com/uS95PxOzYvU3ekdcQZVwSYo7owsUDD8Y-Tcn1kzfgKRLV9rjgqkE6yQo6EafUMphG1OgqbWhSmda-4LlbnXn",
+          "https://play-lh.googleusercontent.com/byDj9S07zHFslq_CAEhqFL_ohhlXdEPUkESczOEA-Oyq9Mz2jVlPnk9KBdkyaz0XTD3CayCtCN_x88jfY6H7",
+          "https://play-lh.googleusercontent.com/3_xyVPHrKP5RsMDrI6DiRJwyeCSQhkun-TiJCDzLMVzM09IkrRyXTZLNaygwDqPccv6HkP0ziXIVNOl8QcSPLMI"
         ],
         "playstore": {
           "categories": [
             "Adventure",
-            "Action"
+            "Action",
+            "Casual"
           ],
-          "score": 4.02,
-          "downloadCount": 832023
+          "score": 4.35,
+          "downloadCount": 3857586
         }
       }
     ]
