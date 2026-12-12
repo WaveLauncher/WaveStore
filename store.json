@@ -8,34 +8,10 @@
   "featured": {
     "apps": [
       {
-        "id": "jr.brian.home",
-        "name": "Jarngreipr",
-        "author": "BrianJr03",
-        "description": "LG V60 dual-screen utility",
-        "url": "https://github.com/BrianJr03/Jarngreipr",
-        "source": "GitHub",
-        "free": true,
-        "categories": [
-          "Utilities"
-        ],
-        "screenSupport": [
-          "dual"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/jr.brian.home/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 115515
-        }
-      },
-      {
-        "id": "com.joeysretro.joey64",
-        "name": "Joey64",
-        "author": "JoeysRetroHandhelds",
-        "description": "Nintendo 64 emulator for Android handhelds",
-        "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+        "id": "io.navivani.swiff",
+        "name": "Swiff",
+        "author": "NaviVani",
+        "url": "https://github.com/NaviVani-dev/Swiff",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -47,21 +23,22 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.joeysretro.joey64/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.navivani.swiff/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 4907
+          "downloadCount": 64537
         }
       },
       {
-        "id": "com.med.sleepmanager",
-        "name": "Sleepmanager",
-        "author": "Baggio94",
-        "url": "https://github.com/Baggio94/SleepManager",
-        "source": "GitHub",
+        "id": "org.localsend.localsend_app",
+        "name": "LocalSend: Transfer Files",
+        "author": "Tien Do Nam",
+        "description": "Send files to nearby devices - open source, cross platform",
+        "url": "https://play.google.com/store/apps/details?id=org.localsend.localsend_app",
+        "source": "PlayStore",
         "free": true,
         "categories": [
-          "Utilities"
+          "Tools"
         ],
         "screenSupport": [
           "single"
@@ -69,55 +46,55 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.med.sleepmanager/icon.png",
+        "icon": "https://play-lh.googleusercontent.com/M33xh7ahqjZnunTUOX1-p13D8z3ZX9R8Y41ooCm5SENNxtN_1htUR0t2M7RKjTL4UxuJ9GAsfBQVleL3g5mLMg=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/NMGEF9KTyRMQhqBRiilVcSskLIdMvUWizrQ6rEqMqOwvHCP0vTeWkXtY3pT8wyleDU86AE_mgYLVEpeciN6VXNE",
+          "https://play-lh.googleusercontent.com/PH06ETDEcXkYRIVmOjW6pBDZOMShEbq7xpAoqRl1WeT0_IpG3SwInhWefziGHs-jlfkd1BMdnoS4qzyMzbAtqw",
+          "https://play-lh.googleusercontent.com/wzEB784y8NdVNkO0YbsRQGp9SjT-i4Lvz8_vDHBWBmVZXnrQ3Q7f3bDiXZzbt6DAWpovRQI0RmAAuK9UhWsWbQ"
+        ],
+        "playstore": {
+          "categories": [
+            "Tools"
+          ],
+          "score": 4.67,
+          "downloadCount": 11234384
+        }
+      },
+      {
+        "id": "dev.nxnative.android.peanuts",
+        "name": "Peanuts Native",
+        "author": "igawa6",
+        "description": "Nintendo Switch emulator for dual-screen handhelds",
+        "url": "https://github.com/igawa6/peanuts-native",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Emulator"
+        ],
+        "screenSupport": [
+          "dual"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.nxnative.android.peanuts/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 335780
+          "downloadCount": 12558867
         }
       }
     ],
     "games": [
       {
-        "id": "com.humblebundle.wizardoflegend",
-        "name": "Wizard of Legend",
-        "author": "Balor Games",
-        "description": "Fast paced dungeon crawler with rogue-like elements",
-        "url": "https://play.google.com/store/apps/details?id=com.humblebundle.wizardoflegend",
-        "source": "PlayStore",
-        "free": false,
-        "categories": [
-          "Action"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/TX83xwM-LmI-uDXMHW8va3SEDMmIyd1OqlAQNxnnrt8a1JqTPgK96aM72MWYerZrg9carSswgMapYVv7ro5Jfzo=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/BVdYCoNqn6Rxwvfc9PvV4NJs6DoFOR-RDuwvvBVNJs5tkZ5P1sErtm28rWMT1NAu5L89F2tajilGFm6I5vTPmQ",
-          "https://play-lh.googleusercontent.com/aKPCipcA8BNvB8vhigTeU3n0Y3vE4ekcl0EKPnqEMZq9NswMg5o1mRE48nPh96zmOz61EaIEHf85XD86Xj2gFw",
-          "https://play-lh.googleusercontent.com/aDWqlVDUQglWYDBHUOfi3RhOzbSlLf-oHygjKttBQ28fJBSkVYF58E3lPFmktA_ZnpoVYpmxhlrM5EC3vr1wX5g"
-        ],
-        "playstore": {
-          "categories": [
-            "Action"
-          ],
-          "score": 3.97,
-          "downloadCount": 13764
-        }
-      },
-      {
-        "id": "com.carxtech.rally",
-        "name": "CarX Rally",
-        "author": "CarX Technologies",
-        "description": "Win all stages of the Rally Championship and become a Legend",
-        "url": "https://play.google.com/store/apps/details?id=com.carxtech.rally",
+        "id": "com.toppluva.grandmountain2",
+        "name": "Grand Mountain Adventure 2",
+        "author": "Toppluva AB",
+        "description": "An open-world skiing and snowboarding adventure.",
+        "url": "https://play.google.com/store/apps/details?id=com.toppluva.grandmountain2",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Racing"
+          "Sports"
         ],
         "screenSupport": [
           "single"
@@ -125,26 +102,26 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/0nEKeYBUICZb5YkaiKF2VK5W3kheCerppClJ1n0XH6-iHOYqo-BuW4w6R5_HwBtj9BU8Br82zOtGHf1CBReg=s512",
+        "icon": "https://play-lh.googleusercontent.com/QipLaaP7jJtYmryKeDItPSDA_nwXYKmNimTVwJz3iGFlz4MrL9zzJCQ6SnlHGuQgqLCUfq1201ZtzIjoN5Ku6A=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/wd2r1P_o2PMgDhPWFPpjHkwHIaFHuAWzQsiljexwOFYN1XQ2Go6yc-jF6EewZQ8CqPZl-fpdSvLiUMzOQQuHfg",
-          "https://play-lh.googleusercontent.com/qtV0G8ZqBnC_6CkdOiLrglSdcBnZeb7pkL2gGX7sDmwQ59_lxppmQsv0GOaP4-qe6CmAY9fsiMAfafZE8Z3eOGk",
-          "https://play-lh.googleusercontent.com/33B2QGWOuqOCRTYglpxbnq1kvZdDb9uaFIJXGEJjiEc2lEUVFd3zUBwb_6g8PXROCEnRFdW1JK4KE4fmLOv9SDo"
+          "https://play-lh.googleusercontent.com/pI4vfo28vhwR9FzDFPG3qJ8M-x5Fh6WraO51kLaPrvK1wReX9O4Cil5I5BBDH7s-6gchyRVoTu4ewTr7GbANcA",
+          "https://play-lh.googleusercontent.com/7cFpUt30RJ_BjWys81JoHPXUZlZ6MUNeKdyLGx6gcQ2S-OgqIR0sCSknMEZZw_piwU71vj3KleerdohiLcan",
+          "https://play-lh.googleusercontent.com/FXadTFqU-Tvn_LXwdrqjP-Z0Gl5a_kUwOYD3_6Xd5N8nBs4ZLv2EWO39LPsMNUncz1AgaTdbEE_6dVFLb-oc0d0"
         ],
         "playstore": {
           "categories": [
-            "Racing"
+            "Sports"
           ],
-          "score": 4.01,
-          "downloadCount": 30285018
+          "score": 4.42,
+          "downloadCount": 3190975
         }
       },
       {
-        "id": "com.playdead.limbo.full",
-        "name": "LIMBO",
-        "author": "Playdead",
-        "description": "Uncertain of his sister's fate, a boy enters LIMBO.",
-        "url": "https://play.google.com/store/apps/details?id=com.playdead.limbo.full",
+        "id": "com.noodlecake.drtc",
+        "name": "Death Road to Canada",
+        "author": "Noodlecake",
+        "description": "Death Road to Canada is a Randomly Generated Road Trip Action-RPG.",
+        "url": "https://play.google.com/store/apps/details?id=com.noodlecake.drtc",
         "source": "PlayStore",
         "free": false,
         "categories": [
@@ -156,11 +133,11 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/Lo7w-w7NzCvSxNcPTxhDplX4gq_QCmr5ycjnSKqjD_YH2FAi_NnJOKCjbCLt9rBZ5uywopxFRgORchf8iMpUUHM=s512",
+        "icon": "https://play-lh.googleusercontent.com/RI0-pZFk09Hs3zV1qt7NtZmLSL3PPenvjAI63h8kZXQwpMbeuep9KJaPeu3aeUy3_V4ANEAP_9QdArdeGpW_sQ=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/uS95PxOzYvU3ekdcQZVwSYo7owsUDD8Y-Tcn1kzfgKRLV9rjgqkE6yQo6EafUMphG1OgqbWhSmda-4LlbnXn",
-          "https://play-lh.googleusercontent.com/byDj9S07zHFslq_CAEhqFL_ohhlXdEPUkESczOEA-Oyq9Mz2jVlPnk9KBdkyaz0XTD3CayCtCN_x88jfY6H7",
-          "https://play-lh.googleusercontent.com/3_xyVPHrKP5RsMDrI6DiRJwyeCSQhkun-TiJCDzLMVzM09IkrRyXTZLNaygwDqPccv6HkP0ziXIVNOl8QcSPLMI"
+          "https://play-lh.googleusercontent.com/bfGfw4qjQacuSeUg1ufQae5Zu7M1ipvcwwcZPpu7tXRuxY0deBnp7MXtll61Oah1MeG_3oU1T4kYYDEiaKEhag",
+          "https://play-lh.googleusercontent.com/nh67PIUndNC_owWmi5Bdz12cG_eLPQAGm8Byxla-ttcu7-lcHfLp_5ipygiG10J2QzNMm60ttsqexVanPTatWA",
+          "https://play-lh.googleusercontent.com/xtU3iHNNyv-JzArXqwPUkR0SAB0wluRYA5mq5CkNGHo4TiFI9M8tvdtTSetojHlyHkJbfXT9tLcVSJPwBrpLxw"
         ],
         "playstore": {
           "categories": [
@@ -168,8 +145,39 @@
             "Action",
             "Casual"
           ],
-          "score": 4.35,
-          "downloadCount": 3857586
+          "score": 3.9,
+          "downloadCount": 518094
+        }
+      },
+      {
+        "id": "com.feralinteractive.hitmanabsolution_android",
+        "name": "Hitman: Absolution",
+        "author": "Feral Interactive",
+        "description": "Plan. Adapt. Assassinate.",
+        "url": "https://play.google.com/store/apps/details?id=com.feralinteractive.hitmanabsolution_android",
+        "source": "PlayStore",
+        "free": false,
+        "categories": [
+          "Action"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/sZ2vcnPx2dGILYDxX4e6VIFZq1lWdBvekVFSGphJa2Lnreo7ghXsaP11nIKq77Rl775JN6zgf7v9whOmKwpWMoY=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/qZcH3fQ64twfHzdEYvBCkVNsC-Mw4OM9boEtlhdzpv8grlBmnugija5ZdZ6aGAHPIf-DMvJOcG9JQh_Wt-pOdg",
+          "https://play-lh.googleusercontent.com/dkXgIzTFRqC87rSAUMGUumfBfJGrJoAxI1Re3xhx0WiNrL2n6IWCoB6LyElb5hb-oNH_GLGODbisBz1kEl-EiA",
+          "https://play-lh.googleusercontent.com/40vU_fh8JfFtE2kW-ZTxsAdNqfIvZgyda1MHljClt7SxouCdxQtrKTK8B5ireokvF_CT0eyufpdi_9jA1Ck4iQ"
+        ],
+        "playstore": {
+          "categories": [
+            "Action"
+          ],
+          "score": 4.56,
+          "downloadCount": 66376
         }
       }
     ]
