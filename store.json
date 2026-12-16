@@ -8,65 +8,34 @@
   "featured": {
     "apps": [
       {
-        "id": "com.moonbench.bifrost",
-        "name": "Bifrost",
-        "author": "Pollux-MoonBench",
-        "description": "System-level performance tweaks for Android handhelds",
-        "url": "https://github.com/Pollux-MoonBench/Bifrost",
+        "id": "com.stormpanda.betterdualscreenassistant",
+        "name": "better-dual-screen-assistant",
+        "author": "stormpanda",
+        "description": "",
+        "url": "https://github.com/stormpanda/better-dual-screen-assistant",
         "source": "GitHub",
         "free": true,
         "categories": [
           "Utilities"
         ],
         "screenSupport": [
-          "single"
+          "dual"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.moonbench.bifrost/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.stormpanda.betterdualscreenassistant/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 142349
+          "downloadCount": 11456
         }
       },
       {
-        "id": "com.valvesoftware.steamlink",
-        "name": "Steam Link",
-        "author": "Valve Corporation",
-        "description": "Stream Your Steam Library",
-        "url": "https://play.google.com/store/apps/details?id=com.valvesoftware.steamlink",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Streaming"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/6TU14znIBQ6oierlwk8twhgqDLMhA3y-a-daQq8jF5d_OZpk9HpEo9rlMQ_KhxSUQ-mpohuQLVmH-jy6zoVCaTU=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/MjDn1K-B4a_HeXY1CaSO8MHYH-HvvA5vecg_-skhHQWEc08577Vzq0pXP0VKHxUVSk4nhzvrNlKgm4R4qaKiKQ",
-          "https://play-lh.googleusercontent.com/lIWoeH41NjfUwEK6u5sFeBUgixkTLYbebCy-AziPk-d9JjoBlRNzBV7udh23Tz92lT36H_V5F0tYCEOQh2Sfow",
-          "https://play-lh.googleusercontent.com/knRCzJ4pv3P5_1qZaUZ1Vemc5dQHOKu_2Q7Zqr2Gvldu3Sy4abHyeFk1Vo5whNj5KFb5ZNjUJ6aej1HbjszyKIc"
-        ],
-        "playstore": {
-          "categories": [
-            "Entertainment"
-          ],
-          "score": 3.32,
-          "downloadCount": 29622712
-        }
-      },
-      {
-        "id": "org.tvp.kirikiri2_yuri_debloated_10309",
-        "name": "Kirikiroid2 Debloated",
-        "author": "enaix",
-        "description": "KiriKiri visual novel engine player without adware",
-        "url": "https://github.com/enaix/Kirikiroid2-debloated",
+        "id": "xyz.aethersx2.android",
+        "name": "NetherSX2",
+        "author": "Trixarian",
+        "description": "PlayStation 2 emulator",
+        "url": "https://github.com/Trixarian/NetherSX2-patch",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -78,20 +47,79 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.tvp.kirikiri2_yuri_debloated_10309/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.android/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 48944
+          "downloadCount": 3789877
+        }
+      },
+      {
+        "id": "it.ottaviomiele.chd",
+        "name": "CHDroid",
+        "author": "Ottavio97",
+        "description": "CHD file converter for Android",
+        "url": "https://github.com/Ottavio97/CHDroid",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Utilities"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/it.ottaviomiele.chd/icon.png",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/IGXGq0iwhnWvQoJQ9iaPfu6gPCs5dQhour5G71N2pWYDyRc4tzeQhNYdsA9gJp3tAdrCPtiwBeOthxEJU3rIpg",
+          "https://play-lh.googleusercontent.com/JkeoMA6dbrpnSZIxuvDImeDYOP83lmGRO0hUmLLMdRjRQeKjKBr_i6RZ-QYVZHCK55yJFkIzEpy8gV8StOZF",
+          "https://play-lh.googleusercontent.com/EU7mFatA6B3v5TZ6EMCYtB3EEuqsn7iOimZih5ZhyTSmvLRnZOsah3EyFnQ6CPDDoDbDD5mmp2cZpoKWN4PoMQ"
+        ],
+        "github": {
+          "downloadCount": 75107
         }
       }
     ],
     "games": [
       {
-        "id": "com.pixelbite.sg",
-        "name": "Space Marshals",
-        "author": "Pixelbite",
-        "description": "A Sci-fi Wild West adventure in outer space!",
-        "url": "https://play.google.com/store/apps/details?id=com.pixelbite.sg",
+        "id": "com.hazegames.fractalspace",
+        "name": "Fractal Space",
+        "author": "Haze Games",
+        "description": "Taser charged and jetpack refuelled. Are you ready for this space station?",
+        "url": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspace",
+        "source": "PlayStore",
+        "free": true,
+        "categories": [
+          "Adventure"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/f6EUd6fLSeuPCpfgHFfjRrsVFaLNdxsNQHVVPCcKPL04OJvvosYrPJoPmR5v4gQIMisGkm9Kk138R2GgiACKEQ=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/eNuc8fpN7fynVNDlIkCplNejncZiTpjWUcalygjIIHkAqV3z8KGYArANYHWNLqgp1opm1XSvMyljT3EwsU-gZA",
+          "https://play-lh.googleusercontent.com/-p3m-54OCjO2gqGw8I8jI9h-xUFHSJP1K0ITpmAFd1Y7hzSp18yEPtKF_Ph4UDyMvdEvz_e5eAUUaM9OApPh",
+          "https://play-lh.googleusercontent.com/VqXahX-hUdivgNtw_-1-sEGIksXmqLf86UQrmiInBOBl8o1xV3TXi-qfmyOnAzBDq-IABo9UuGjp3LtGm7KxAg"
+        ],
+        "playstore": {
+          "categories": [
+            "Adventure",
+            "Action"
+          ],
+          "score": 4.65,
+          "downloadCount": 6141648
+        }
+      },
+      {
+        "id": "com.tipsworks.android.pascalswager.google",
+        "name": "Pascal's Wager",
+        "author": "Giant Global",
+        "description": "An unprecedented hardcore Soulsborn-like title on mobile",
+        "url": "https://play.google.com/store/apps/details?id=com.tipsworks.android.pascalswager.google",
         "source": "PlayStore",
         "free": false,
         "categories": [
@@ -103,58 +131,27 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/wq9sFKw7U9Tw2PX9xc8YjGLy8lO7fKddd0_cdDOQrTI_8ap08usqby7HoXLztUbVfK11oYdzfl8vM9Xe-Ir-=s512",
+        "icon": "https://play-lh.googleusercontent.com/weDwpkkFqxcrcYwaLGxNmXYCbMI35peJpmvQxpThp0lcxzsu3eTv_2x0bKFkE5EcGAtYWmcxk0QQDIzxSCMcqg=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/OgEqn1zFe4GPVCnBzGL4jXhLajOl3Kh7lxwpmAXAHZfnRPIcV32AOyUlnEJmPkd5YA-A2h8XmgvAKwk5HEzs",
-          "https://play-lh.googleusercontent.com/ycpN-pWrDjfvDYEyxjIjshc6JbXCELb0-cg18YLGymnJ0EK9aYcFs2dyZKezWCzgZ1sQe1iC-uULQLxJxrwBpA",
-          "https://play-lh.googleusercontent.com/neCEH4Ky3Daof6Hp75yb3GrcKLYSAMt967KsAcWVzHBG2-X2Nbj5Vpb8cyukHZqZoCsBj-eYWmmfjnob8lqp"
-        ],
-        "playstore": {
-          "categories": [
-            "Action"
-          ],
-          "score": 4.57,
-          "downloadCount": 430995
-        }
-      },
-      {
-        "id": "com.rockstargames.bully",
-        "name": "Bully: Anniversary Edition",
-        "author": "Rockstar Games",
-        "description": "Rockstar Games invades the schoolyard in Bully: Anniversary Edition",
-        "url": "https://play.google.com/store/apps/details?id=com.rockstargames.bully",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Action"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/PIzZmUVhiDSR7VJhhRaDj8S8lMtj68qKHowwmkVf8Mr7yQ6uaYmusmBETKeJc0MoHTTPz_SUBbkFIoHiMfjJ=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/AEVHJigdyOEacRmiCYKUJeIBg-OZLQWv0j2QS9Uu8xQBo0GcYOm6Wv8WoocyMtPNbbIlt59Xe64SUNFU1G-FwJ0",
-          "https://play-lh.googleusercontent.com/OgKfPxYwBNJnpaUM-awghzhyOBOeYHMlygFslKRoUNhnUYXzcIyhVf8F8I4mxmCn9LiLY-XRMTFICUOa4myX",
-          "https://play-lh.googleusercontent.com/wLDTJsGHuf59PgNQ7CUYmFWU9IxoV8yUWju-rfexXvNXPA2rla9F8wXPulwsp9f1PWM34uWryfW4Z8Vsk-jw5g"
+          "https://play-lh.googleusercontent.com/BDZSGvW2Tvf3LZsju1Phmzac1mb-TEZSt487FnKHnRBhzj9_43gkT5_4L6NjLIuENxXP8tWesV6_bpyFqSS7gQ",
+          "https://play-lh.googleusercontent.com/oZHP_x4k5va4sEYQbJUeNxoKQcqxV56C_a3y2r2wJQ9IOwiEMCPRKn7l7TY2Na24rFHqDUkPfjl4Rwqkr7vrFA",
+          "https://play-lh.googleusercontent.com/dzccnNomFqV19NFLVH8U_Xrhaz58IDOzkjoEi8lvxl_EtALlZGpqY8_dozklJYNqxe8yLWbxvKjDPoIiUdlr"
         ],
         "playstore": {
           "categories": [
             "Action",
-            "Casual"
+            "Role Playing"
           ],
-          "score": 3.96,
-          "downloadCount": 7556169
+          "score": 3.1,
+          "downloadCount": 238007
         }
       },
       {
-        "id": "com.rockstargames.gtavc.de",
-        "name": "GTA: Vice City - Definitive",
+        "id": "com.rockstargames.gtactw",
+        "name": "GTA: Chinatown Wars",
         "author": "Rockstar Games",
-        "description": "Welcome to the 1980s",
-        "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtavc.de",
+        "description": "Left for dead in the worst place in America",
+        "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtactw",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -166,18 +163,18 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/PMwwyuavLk0Ob6vd8NXYW3yDu-yzQ5T_ZgYe0duQkft0ygCBfNGUCZztAPRcw6H6G1nIkNhB3ImyslXRy-GL=s512",
+        "icon": "https://play-lh.googleusercontent.com/5WerlJGlPMVxLBrGmvOIdB0d3UXiHjyX7p5ygdUMDVlesavbwBPNFLv3FzQfaYRNLm8XhRStMAH96G8fFrYOqA=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/689IlLiWUIZ1nYZ2ZdsUlnQYmNuS0RFE82vtvHQ5V1E1NQ8_GubvkA65JSAPJMoUe_zvsPWZrBack5jcdIDC",
-          "https://play-lh.googleusercontent.com/6CzgtY0mWu9fubH65ZwX-9QAaWNGWTMl4ZoQBQZcpG1BZyxtJmtgecRYkE7hFE4X4IWwYFsG9nbMY3NqFp61J0c",
-          "https://play-lh.googleusercontent.com/HAEvrnPMQpKMXWVO67A9LxybkBt7kclJaBtICYaTXyC_5IKbEKk8_D4n7cWjXRsn1KsZKkH-NZt_UMez_6GE"
+          "https://play-lh.googleusercontent.com/v1arwHEo8OleUP2fjy-8B_hWpKKM7Znc8O75UnXjZ83iKMepajDmQxEwBMxmpMJ93otGQi_wh1iF4A3AVW1lXPc",
+          "https://play-lh.googleusercontent.com/Ki1rWvIUw7kNrZk8JpDiXufF4XEu6C0oieoKZPjVQUtnMMAWaTj9C3d-X0hYmP34oXNbGauyIuEkLnA7LenO",
+          "https://play-lh.googleusercontent.com/eUNGJUMxvfmcnOgk2oYidWZ2IMQG15oajuMAqfu-9DD9H0RDj7WDSpJLC8TpfnHuosGX3z2ZrMYnhOsZJ9T0"
         ],
         "playstore": {
           "categories": [
             "Action"
           ],
-          "score": 3.57,
-          "downloadCount": 6856306
+          "score": 3.41,
+          "downloadCount": 17278373
         }
       }
     ]
