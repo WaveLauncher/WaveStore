@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T17:23:04Z",
+  "generatedAt": "2026-12-16T17:25:54Z",
   "counts": {
     "apps": 78,
-    "games": 191
+    "games": 196
   },
   "featured": {
     "apps": [
@@ -3428,6 +3428,26 @@
       }
     },
     {
+      "id": "com.c4rlox.simpsons",
+      "name": "The Simpsons: Hit & Run",
+      "author": "Carlox33",
+      "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
+      "url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Action"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.c4rlox.simpsons/icon.png",
+      "screenshots": []
+    },
+    {
       "id": "com.camouflaj.republique",
       "name": "République",
       "author": "Camouflaj Holdings Inc",
@@ -5227,6 +5247,26 @@
       }
     },
     {
+      "id": "com.nfscarbon.androidevolved",
+      "name": "Need for Speed: Carbon",
+      "author": "codepdbh",
+      "description": "Need for Speed Carbon PC (2006) statically recompiled for Android, with the NFSCO online mod",
+      "url": "https://github.com/codepdbh/nfscarbonpc-androidevolved",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Racing"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.nfscarbon.androidevolved/icon.png",
+      "screenshots": []
+    },
+    {
       "id": "com.nfsmw.android",
       "name": "Need for Speed: Most Wanted",
       "author": "codepdbh",
@@ -5917,6 +5957,26 @@
         "score": 3.45,
         "downloadCount": 35818
       }
+    },
+    {
+      "id": "com.racas.underground2",
+      "name": "Need for Speed: Underground 2",
+      "author": "PotatoRecomp",
+      "description": "Unofficial native Android port of Need for Speed: Underground 2, built through static recompilation. Requires your own legally obtained game files.",
+      "url": "https://github.com/PotatoRecomp/Underground-2-Android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Racing"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.racas.underground2/icon.png",
+      "screenshots": []
     },
     {
       "id": "com.rawfury.kingdom2crowns",
@@ -7637,6 +7697,26 @@
       }
     },
     {
+      "id": "org.nfsu.android",
+      "name": "Need for Speed: Underground",
+      "author": "cherepavel",
+      "description": "Need For Speed Underground Xbox Original port for Android",
+      "url": "https://github.com/cherepavel/nfsu1-android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Racing"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/org.nfsu.android/icon.png",
+      "screenshots": []
+    },
+    {
       "id": "org.opennectar",
       "name": "Pikmin (Open Nectar)",
       "author": "SSunnKing",
@@ -7744,6 +7824,26 @@
         "score": 4.54,
         "downloadCount": 6638132
       }
+    },
+    {
+      "id": "ru.wohlsoft.thextech",
+      "name": "TheXTech",
+      "author": "TheXTech",
+      "description": "The full port of the SMBX engine from VB6 into C++ and SDL2, FreeImage and MixerX",
+      "url": "https://github.com/TheXTech/TheXTech",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Action"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/ru.wohlsoft.thextech/icon.png",
+      "screenshots": []
     },
     {
       "id": "su.xash.engine",

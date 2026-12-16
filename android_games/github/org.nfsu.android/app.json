@@ -1,0 +1,20 @@
+{
+  "id": "org.nfsu.android",
+  "name": "Need for Speed: Underground",
+  "author": "cherepavel",
+  "description": "Need For Speed Underground Xbox Original port for Android",
+  "url": "https://github.com/cherepavel/nfsu1-android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Racing"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/org.nfsu.android/icon.png",
+  "screenshots": []
+}

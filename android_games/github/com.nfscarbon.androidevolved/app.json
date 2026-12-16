@@ -1,0 +1,20 @@
+{
+  "id": "com.nfscarbon.androidevolved",
+  "name": "Need for Speed: Carbon",
+  "author": "codepdbh",
+  "description": "Need for Speed Carbon PC (2006) statically recompiled for Android, with the NFSCO online mod",
+  "url": "https://github.com/codepdbh/nfscarbonpc-androidevolved",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Racing"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.nfscarbon.androidevolved/icon.png",
+  "screenshots": []
+}

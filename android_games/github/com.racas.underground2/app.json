@@ -1,0 +1,20 @@
+{
+  "id": "com.racas.underground2",
+  "name": "Need for Speed: Underground 2",
+  "author": "PotatoRecomp",
+  "description": "Unofficial native Android port of Need for Speed: Underground 2, built through static recompilation. Requires your own legally obtained game files.",
+  "url": "https://github.com/PotatoRecomp/Underground-2-Android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Racing"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_games/github/com.racas.underground2/icon.png",
+  "screenshots": []
+}
