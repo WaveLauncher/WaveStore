@@ -8,38 +8,15 @@
   "featured": {
     "apps": [
       {
-        "id": "com.stormpanda.betterdualscreenassistant",
-        "name": "better-dual-screen-assistant",
-        "author": "stormpanda",
-        "description": "",
-        "url": "https://github.com/stormpanda/better-dual-screen-assistant",
+        "id": "dev.questheld.host.pacing",
+        "name": "Amaterasu",
+        "author": "VishantEXE",
+        "description": "Bring Android games and presentations to a bigger screen with Moonlight or Artemis, with optional FSR upscaling",
+        "url": "https://github.com/VishantEXE/Amaterasu",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Utilities"
-        ],
-        "screenSupport": [
-          "dual"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.stormpanda.betterdualscreenassistant/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 11456
-        }
-      },
-      {
-        "id": "xyz.aethersx2.android",
-        "name": "NetherSX2",
-        "author": "Trixarian",
-        "description": "PlayStation 2 emulator",
-        "url": "https://github.com/Trixarian/NetherSX2-patch",
-        "source": "GitHub",
-        "free": true,
-        "categories": [
-          "Emulator"
+          "Streaming"
         ],
         "screenSupport": [
           "single"
@@ -47,18 +24,18 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.android/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.questheld.host.pacing/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 3789877
+          "downloadCount": 206
         }
       },
       {
-        "id": "it.ottaviomiele.chd",
-        "name": "CHDroid",
-        "author": "Ottavio97",
-        "description": "CHD file converter for Android",
-        "url": "https://github.com/Ottavio97/CHDroid",
+        "id": "app.nanostack.pixelguide",
+        "name": "Pixel Guide Android",
+        "author": "rexmont",
+        "description": "Pixel art scaling and display guide",
+        "url": "https://github.com/rexmont/Pixel-Guide-Android",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -70,28 +47,55 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/it.ottaviomiele.chd/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/app.nanostack.pixelguide/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 206308
+        }
+      },
+      {
+        "id": "com.valvesoftware.steamlink",
+        "name": "Steam Link",
+        "author": "Valve Corporation",
+        "description": "Stream Your Steam Library",
+        "url": "https://play.google.com/store/apps/details?id=com.valvesoftware.steamlink",
+        "source": "PlayStore",
+        "free": true,
+        "categories": [
+          "Streaming"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/6TU14znIBQ6oierlwk8twhgqDLMhA3y-a-daQq8jF5d_OZpk9HpEo9rlMQ_KhxSUQ-mpohuQLVmH-jy6zoVCaTU=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/IGXGq0iwhnWvQoJQ9iaPfu6gPCs5dQhour5G71N2pWYDyRc4tzeQhNYdsA9gJp3tAdrCPtiwBeOthxEJU3rIpg",
-          "https://play-lh.googleusercontent.com/JkeoMA6dbrpnSZIxuvDImeDYOP83lmGRO0hUmLLMdRjRQeKjKBr_i6RZ-QYVZHCK55yJFkIzEpy8gV8StOZF",
-          "https://play-lh.googleusercontent.com/EU7mFatA6B3v5TZ6EMCYtB3EEuqsn7iOimZih5ZhyTSmvLRnZOsah3EyFnQ6CPDDoDbDD5mmp2cZpoKWN4PoMQ"
+          "https://play-lh.googleusercontent.com/MjDn1K-B4a_HeXY1CaSO8MHYH-HvvA5vecg_-skhHQWEc08577Vzq0pXP0VKHxUVSk4nhzvrNlKgm4R4qaKiKQ",
+          "https://play-lh.googleusercontent.com/lIWoeH41NjfUwEK6u5sFeBUgixkTLYbebCy-AziPk-d9JjoBlRNzBV7udh23Tz92lT36H_V5F0tYCEOQh2Sfow",
+          "https://play-lh.googleusercontent.com/knRCzJ4pv3P5_1qZaUZ1Vemc5dQHOKu_2Q7Zqr2Gvldu3Sy4abHyeFk1Vo5whNj5KFb5ZNjUJ6aej1HbjszyKIc"
         ],
-        "github": {
-          "downloadCount": 75107
+        "playstore": {
+          "categories": [
+            "Entertainment"
+          ],
+          "score": 3.32,
+          "downloadCount": 29622712
         }
       }
     ],
     "games": [
       {
-        "id": "com.hazegames.fractalspace",
-        "name": "Fractal Space",
-        "author": "Haze Games",
-        "description": "Taser charged and jetpack refuelled. Are you ready for this space station?",
-        "url": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspace",
+        "id": "com.hottagames.nte",
+        "name": "NTE: Neverness to Everness",
+        "author": "N2E",
+        "description": "Supernatural Urban Open World RPG",
+        "url": "https://play.google.com/store/apps/details?id=com.hottagames.nte",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Adventure"
+          "Role Playing"
         ],
         "screenSupport": [
           "single"
@@ -99,31 +103,30 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/f6EUd6fLSeuPCpfgHFfjRrsVFaLNdxsNQHVVPCcKPL04OJvvosYrPJoPmR5v4gQIMisGkm9Kk138R2GgiACKEQ=s512",
+        "icon": "https://play-lh.googleusercontent.com/TGl3DdDbi4hty6ooOhEvv_2s5tkpGLbL6derP8y5hK-_Bw--Ve375b08ba9HHQ9ueRpoQ9oye1T_T24BJriLUmw=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/eNuc8fpN7fynVNDlIkCplNejncZiTpjWUcalygjIIHkAqV3z8KGYArANYHWNLqgp1opm1XSvMyljT3EwsU-gZA",
-          "https://play-lh.googleusercontent.com/-p3m-54OCjO2gqGw8I8jI9h-xUFHSJP1K0ITpmAFd1Y7hzSp18yEPtKF_Ph4UDyMvdEvz_e5eAUUaM9OApPh",
-          "https://play-lh.googleusercontent.com/VqXahX-hUdivgNtw_-1-sEGIksXmqLf86UQrmiInBOBl8o1xV3TXi-qfmyOnAzBDq-IABo9UuGjp3LtGm7KxAg"
+          "https://play-lh.googleusercontent.com/kPbuoflxFoAfsbEZ8i0Lqh10vDPJg_LQuCSFG4oXG7ykpAPgSsXi_Ueur-2ooH6XLcuenEfVn3McVzFy2Q3jbg",
+          "https://play-lh.googleusercontent.com/tIc3NoSbMxojzRoaWPvys9c5DkP6JJhkaoi0wVNFPSO4jaj5izPvXKlU0Ovl7DcZKf_K6GMne9CATUrw_n-v1w",
+          "https://play-lh.googleusercontent.com/Bte7hrB9VJBZ5kYWCIGHsSjCN7iGLn5opOJDl5RxofIfc4FbrYJOZnmnUvZyzVC8v4__v9oL5-AspUid_DBICA"
         ],
         "playstore": {
           "categories": [
-            "Adventure",
-            "Action"
+            "Role Playing"
           ],
-          "score": 4.65,
-          "downloadCount": 6141648
+          "score": 4.56,
+          "downloadCount": 6979859
         }
       },
       {
-        "id": "com.tipsworks.android.pascalswager.google",
-        "name": "Pascal's Wager",
-        "author": "Giant Global",
-        "description": "An unprecedented hardcore Soulsborn-like title on mobile",
-        "url": "https://play.google.com/store/apps/details?id=com.tipsworks.android.pascalswager.google",
+        "id": "com.pwrd.unrulyheroesmobile",
+        "name": "Unruly Heroes",
+        "author": "Perfect Game Speed",
+        "description": "Set out on a epic journey to the west and let's kung-fu-them-all!",
+        "url": "https://play.google.com/store/apps/details?id=com.pwrd.unrulyheroesmobile",
         "source": "PlayStore",
         "free": false,
         "categories": [
-          "Action"
+          "Arcade"
         ],
         "screenSupport": [
           "single"
@@ -131,27 +134,28 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/weDwpkkFqxcrcYwaLGxNmXYCbMI35peJpmvQxpThp0lcxzsu3eTv_2x0bKFkE5EcGAtYWmcxk0QQDIzxSCMcqg=s512",
+        "icon": "https://play-lh.googleusercontent.com/HcVZ4XrBhjqOsvg8uxWQodSCTem_o6bxa_VRJti27qzurjfVb7fHeUjoEbmKbzu4UbSHFvMoXb6JC4V2pwCTng=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/BDZSGvW2Tvf3LZsju1Phmzac1mb-TEZSt487FnKHnRBhzj9_43gkT5_4L6NjLIuENxXP8tWesV6_bpyFqSS7gQ",
-          "https://play-lh.googleusercontent.com/oZHP_x4k5va4sEYQbJUeNxoKQcqxV56C_a3y2r2wJQ9IOwiEMCPRKn7l7TY2Na24rFHqDUkPfjl4Rwqkr7vrFA",
-          "https://play-lh.googleusercontent.com/dzccnNomFqV19NFLVH8U_Xrhaz58IDOzkjoEi8lvxl_EtALlZGpqY8_dozklJYNqxe8yLWbxvKjDPoIiUdlr"
+          "https://play-lh.googleusercontent.com/9wkPjW3Wc1l8kdtHmAuZP6Mik1Gug59MC0LxM62G6S2Rmsduxf6O0_TS8x7scadBubnERWo3tZ7C0zZW2v1N9BQ",
+          "https://play-lh.googleusercontent.com/5qYldqq5TBbGc5bgPCnDd249KwkhfVn0csXRaUgjs-gk4WjtmaxIhTTXnj1qqLaL4j6IJ37srM-4ZV723WN0",
+          "https://play-lh.googleusercontent.com/P3qeI8ajtSKbqmj-aXxJHxHUGJ96bvK-HX1sXEmEdyHmrAHoA5LMZCBP9tRMVkrCahaD4JVyDZSqiF15sTws"
         ],
         "playstore": {
           "categories": [
+            "Arcade",
             "Action",
-            "Role Playing"
+            "Casual"
           ],
-          "score": 3.1,
-          "downloadCount": 238007
+          "score": 3.45,
+          "downloadCount": 35818
         }
       },
       {
-        "id": "com.rockstargames.gtactw",
-        "name": "GTA: Chinatown Wars",
-        "author": "Rockstar Games",
-        "description": "Left for dead in the worst place in America",
-        "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtactw",
+        "id": "com.feralinteractive.laracroftgol_android",
+        "name": "Lara Croft: Guardian of Light",
+        "author": "Feral Interactive",
+        "description": "Play the first two levels, the unlock the full game via in-app purchase.",
+        "url": "https://play.google.com/store/apps/details?id=com.feralinteractive.laracroftgol_android",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -163,18 +167,18 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/5WerlJGlPMVxLBrGmvOIdB0d3UXiHjyX7p5ygdUMDVlesavbwBPNFLv3FzQfaYRNLm8XhRStMAH96G8fFrYOqA=s512",
+        "icon": "https://play-lh.googleusercontent.com/wJHaKvTTIdQJEWPaN4DeBhhzyPFiujEW0HNCvTugzCPPjCzHX9LD119zVoGbcD9q0L5cc3mlFyWZscaU7OHOCg=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/v1arwHEo8OleUP2fjy-8B_hWpKKM7Znc8O75UnXjZ83iKMepajDmQxEwBMxmpMJ93otGQi_wh1iF4A3AVW1lXPc",
-          "https://play-lh.googleusercontent.com/Ki1rWvIUw7kNrZk8JpDiXufF4XEu6C0oieoKZPjVQUtnMMAWaTj9C3d-X0hYmP34oXNbGauyIuEkLnA7LenO",
-          "https://play-lh.googleusercontent.com/eUNGJUMxvfmcnOgk2oYidWZ2IMQG15oajuMAqfu-9DD9H0RDj7WDSpJLC8TpfnHuosGX3z2ZrMYnhOsZJ9T0"
+          "https://play-lh.googleusercontent.com/Pbttd0OuvUNEFltWNOaedeWzT4P_-1EcP4W0tSKBrib0X8NrzqmsgCklfPBlmmy2cZCA0IOQvMNwoF5J8WHEZhU",
+          "https://play-lh.googleusercontent.com/Hbq3DKW511q_ipei9BxF4W70OotL8vb-zb-HyGzqXTqG9ExgdLn9AbokIwTdv4BZJKOMnMKK05OrYBmwvqJ1mK8",
+          "https://play-lh.googleusercontent.com/h4Dgfj26ag4fRXISJJ0zsktuQCv2R_oZ4ZEKmdIuGSZb9z2KXoytfDGq0-eXgaSlvmHBXY5T5MrHlxMrubDOqw"
         ],
         "playstore": {
           "categories": [
             "Action"
           ],
-          "score": 3.41,
-          "downloadCount": 17278373
+          "score": 4.44,
+          "downloadCount": 338327
         }
       }
     ]
