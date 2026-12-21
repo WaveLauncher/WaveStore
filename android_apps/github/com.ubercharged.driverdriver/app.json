@@ -1,0 +1,23 @@
+{
+  "id": "com.ubercharged.driverdriver",
+  "name": "Driver Driver",
+  "author": "Chosen Man Studio",
+  "description": "Find and download Turnip and Adreno GPU drivers for Android emulators",
+  "url": "https://github.com/chosen-man/driver-driver",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Utilities"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 553
+  }
+}

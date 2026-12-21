@@ -1,0 +1,23 @@
+{
+  "id": "com.flycast.emulator.dualscreen",
+  "name": "Flycast (Dual-Screen)",
+  "author": "ItsRetroPup",
+  "description": "Dreamcast emulator fork that displays the VMU on a second screen",
+  "url": "https://github.com/ItsRetroPup/flycast",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 336
+  }
+}

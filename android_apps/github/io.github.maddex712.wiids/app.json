@@ -1,0 +1,23 @@
+{
+  "id": "io.github.maddex712.wiids",
+  "name": "WiiDS",
+  "author": "Maddex712",
+  "description": "Wii and GameCube emulator for Android handhelds with a dual-screen companion",
+  "url": "https://github.com/Maddex712/WiiDS",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 10097
+  }
+}

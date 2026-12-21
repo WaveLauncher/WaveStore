@@ -1,0 +1,23 @@
+{
+  "id": "com.botwrecomp.android",
+  "name": "Zelda: Breath of the Wild (BOTWRecompAndroid)",
+  "author": "mamcjr",
+  "description": "Experimental Android recompilation of The Legend of Zelda: Breath of the Wild",
+  "url": "https://github.com/mamcjr/BOTWRecompAndroid",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 243381
+  }
+}

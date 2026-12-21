@@ -3,8 +3,9 @@
   "name": "PokéDaisy",
   "author": "lidor30",
   "description": "Play Gen 3 Pokémon on the top screen. See everything about your game on the bottom one.",
-  "url": "https://gitlab.com/pokedaisy/pokedaisy",
-  "source": "GitHub",
+  "url": "https://pokedaisy.com/releases/",
+  "source": "HTML",
+  "releaseApi": "https://pokedaisy.com/api/releases/v1/latest.json",
   "free": true,
   "categories": [
     "Emulator"

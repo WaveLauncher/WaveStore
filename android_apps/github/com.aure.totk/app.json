@@ -1,0 +1,23 @@
+{
+  "id": "com.aure.totk",
+  "name": "Zelda: Tears of the Kingdom (TotK Native)",
+  "author": "AurelioB",
+  "description": "Native Android port of The Legend of Zelda: Tears of the Kingdom",
+  "url": "https://github.com/AurelioB/totk-android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 28497
+  }
+}

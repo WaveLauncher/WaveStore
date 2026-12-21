@@ -1,0 +1,23 @@
+{
+  "id": "com.skyrim.ayn",
+  "name": "Skyrim Special Edition (Skyrim SE: Dual Screen)",
+  "author": "Plus-Cloud",
+  "description": "Skyrim Special Edition Android launcher with menus and map on a second screen",
+  "url": "https://github.com/Plus-Cloud/SkyrimSE-DualScreen",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 1763
+  }
+}

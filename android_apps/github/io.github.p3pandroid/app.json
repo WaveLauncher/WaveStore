@@ -1,0 +1,23 @@
+{
+  "id": "io.github.p3pandroid",
+  "name": "Persona 3 Portable (P3P Android)",
+  "author": "voidsx-dev",
+  "description": "Experimental native Android port of Persona 3 Portable",
+  "url": "https://github.com/voidsx-dev/p3p-android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 2272
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dev.shulkds.client",
+  "name": "Minecraft (ShulkDS)",
+  "author": "NaiSenshin",
+  "description": "Minecraft: Java Edition rewritten in Rust for Android handhelds",
+  "url": "https://github.com/NaiSenshin/ShulkDS",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 8118
+  }
+}

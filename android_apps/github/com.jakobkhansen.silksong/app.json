@@ -1,0 +1,23 @@
+{
+  "id": "com.jakobkhansen.silksong",
+  "name": "Hollow Knight: Silksong (Silksong Android)",
+  "author": "jakobkhansen",
+  "description": "Hollow Knight: Silksong Android port with a dual-screen in-game menu",
+  "url": "https://github.com/jakobkhansen/SilksongAndroid",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 37371
+  }
+}

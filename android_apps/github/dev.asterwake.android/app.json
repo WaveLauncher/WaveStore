@@ -1,0 +1,23 @@
+{
+  "id": "dev.asterwake.android",
+  "name": "Asterwake",
+  "author": "Link-248",
+  "description": "Nintendo Switch and Switch 2 compatibility layer for Android",
+  "url": "https://github.com/Link-248/asterwake",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 36877
+  }
+}

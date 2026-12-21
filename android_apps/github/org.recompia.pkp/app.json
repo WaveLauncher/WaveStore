@@ -1,0 +1,23 @@
+{
+  "id": "org.recompia.pkp",
+  "name": "Pokémon Pokopia (Recompia)",
+  "author": "Dittobyte",
+  "description": "Native recompilation of Pokémon Pokopia for Android",
+  "url": "https://github.com/Dittobyte/Recompia",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 404888
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "com.dishii.mm",
+  "name": "Zelda: Majora's Mask (2 Ship 2 Harkinian)",
+  "author": "Waterdish",
+  "description": "Android port of the native Majora's Mask decompilation project",
+  "url": "https://github.com/Waterdish/2ship2harkinian-Android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 94091
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dev.bananative.app",
+  "name": "Banana Native",
+  "author": "Wick3dPhant0m",
+  "description": "Experimental Android compatibility layer for Nintendo Switch and Switch 2 games",
+  "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+  "source": "HTML",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": []
+}

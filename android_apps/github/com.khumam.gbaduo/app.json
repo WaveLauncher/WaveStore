@@ -1,0 +1,23 @@
+{
+  "id": "com.khumam.gbaduo",
+  "name": "GBA Duo",
+  "author": "khumam",
+  "description": "Game Boy, Game Boy Color, and Game Boy Advance emulator with a dual-screen companion",
+  "url": "https://github.com/khumam/gba-duo",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 12132
+  }
+}

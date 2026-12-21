@@ -7,7 +7,7 @@
   "source": "PlayStore",
   "free": true,
   "categories": [
-    "Tools"
+    "Utilities"
   ],
   "screenSupport": [
     "single"
@@ -23,7 +23,7 @@
   ],
   "playstore": {
     "categories": [
-      "Tools"
+      "Utilities"
     ],
     "score": 4.67,
     "downloadCount": 11234384

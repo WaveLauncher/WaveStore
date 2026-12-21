@@ -1,0 +1,23 @@
+{
+  "id": "igawa6.dualsouls",
+  "name": "Hollow Knight (HK: Dual Souls)",
+  "author": "igawa6",
+  "description": "Hollow Knight Android port with dual-screen HUD, map, inventory, and charms",
+  "url": "https://github.com/igawa6/dualsouls",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 21296
+  }
+}

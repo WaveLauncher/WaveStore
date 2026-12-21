@@ -1,0 +1,23 @@
+{
+  "id": "io.github.p4grecomp",
+  "name": "Persona 4 Golden (P4G)",
+  "author": "nxdevxz",
+  "description": "Beta native Android port of Persona 4 Golden",
+  "url": "https://github.com/nxdevxz/p4g-android",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 13590
+  }
+}

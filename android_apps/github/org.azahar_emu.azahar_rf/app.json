@@ -1,0 +1,23 @@
+{
+  "id": "org.azahar_emu.azahar_rf",
+  "name": "Azahar RF",
+  "author": "rfandango",
+  "description": "Experimental Nintendo 3DS emulator fork for Android devices with Adreno GPUs",
+  "url": "https://github.com/rfandango/azahar-rf",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Emulator"
+  ],
+  "screenSupport": [
+    "single"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 0
+  }
+}

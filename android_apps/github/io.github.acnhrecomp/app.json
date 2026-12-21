@@ -1,0 +1,23 @@
+{
+  "id": "io.github.acnhrecomp",
+  "name": "Animal Crossing: New Horizons (Project Dodo)",
+  "author": "Nycolazs",
+  "description": "Native Android port of Animal Crossing: New Horizons made by static recompilation",
+  "url": "https://github.com/Nycolazs/ProjectDodo",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 50596
+  }
+}

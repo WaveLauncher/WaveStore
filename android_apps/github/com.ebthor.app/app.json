@@ -1,0 +1,23 @@
+{
+  "id": "com.ebthor.app",
+  "name": "EarthBound (EarthBound DS)",
+  "author": "dylosama",
+  "description": "EarthBound Android port with a dual-screen companion",
+  "url": "https://github.com/dylosama/EarthboundDS",
+  "source": "GitHub",
+  "free": true,
+  "categories": [
+    "Decompilation"
+  ],
+  "screenSupport": [
+    "dual"
+  ],
+  "platformSupport": [
+    "android"
+  ],
+  "icon": null,
+  "screenshots": [],
+  "github": {
+    "downloadCount": 1021
+  }
+}

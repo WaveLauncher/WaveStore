@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T13:57:44Z",
+  "generatedAt": "2026-12-21T14:20:02Z",
   "counts": {
-    "apps": 77,
+    "apps": 96,
     "games": 196
   },
   "featured": {
@@ -321,6 +321,75 @@
       }
     },
     {
+      "id": "com.aure.totk",
+      "name": "Zelda: Tears of the Kingdom (TotK Native)",
+      "author": "AurelioB",
+      "description": "Native Android port of The Legend of Zelda: Tears of the Kingdom",
+      "url": "https://github.com/AurelioB/totk-android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 28497
+      }
+    },
+    {
+      "id": "com.botwrecomp.android",
+      "name": "Zelda: Breath of the Wild (BOTWRecompAndroid)",
+      "author": "mamcjr",
+      "description": "Experimental Android recompilation of The Legend of Zelda: Breath of the Wild",
+      "url": "https://github.com/mamcjr/BOTWRecompAndroid",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 243381
+      }
+    },
+    {
+      "id": "com.dishii.mm",
+      "name": "Zelda: Majora's Mask (2 Ship 2 Harkinian)",
+      "author": "Waterdish",
+      "description": "Android port of the native Majora's Mask decompilation project",
+      "url": "https://github.com/Waterdish/2ship2harkinian-Android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 94091
+      }
+    },
+    {
       "id": "com.droiddeck.launcher",
       "name": "Droiddeck",
       "author": "Droid-Deck",
@@ -340,6 +409,29 @@
       "screenshots": [],
       "github": {
         "downloadCount": 2312373
+      }
+    },
+    {
+      "id": "com.ebthor.app",
+      "name": "EarthBound (EarthBound DS)",
+      "author": "dylosama",
+      "description": "EarthBound Android port with a dual-screen companion",
+      "url": "https://github.com/dylosama/EarthboundDS",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 1021
       }
     },
     {
@@ -392,6 +484,29 @@
       }
     },
     {
+      "id": "com.flycast.emulator.dualscreen",
+      "name": "Flycast (Dual-Screen)",
+      "author": "ItsRetroPup",
+      "description": "Dreamcast emulator fork that displays the VMU on a second screen",
+      "url": "https://github.com/ItsRetroPup/flycast",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 336
+      }
+    },
+    {
       "id": "com.github.catfriend1.syncthingfork",
       "name": "Syncthing-Fork",
       "author": "researchxxl",
@@ -441,6 +556,29 @@
       }
     },
     {
+      "id": "com.jakobkhansen.silksong",
+      "name": "Hollow Knight: Silksong (Silksong Android)",
+      "author": "jakobkhansen",
+      "description": "Hollow Knight: Silksong Android port with a dual-screen in-game menu",
+      "url": "https://github.com/jakobkhansen/SilksongAndroid",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 37371
+      }
+    },
+    {
       "id": "com.joeysretro.joey64",
       "name": "Joey64",
       "author": "JoeysRetroHandhelds",
@@ -483,6 +621,29 @@
       "screenshots": [],
       "github": {
         "downloadCount": 39345
+      }
+    },
+    {
+      "id": "com.khumam.gbaduo",
+      "name": "GBA Duo",
+      "author": "khumam",
+      "description": "Game Boy, Game Boy Color, and Game Boy Advance emulator with a dual-screen companion",
+      "url": "https://github.com/khumam/gba-duo",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 12132
       }
     },
     {
@@ -692,8 +853,8 @@
       "name": "PokéDaisy",
       "author": "lidor30",
       "description": "Play Gen 3 Pokémon on the top screen. See everything about your game on the bottom one.",
-      "url": "https://gitlab.com/pokedaisy/pokedaisy",
-      "source": "GitHub",
+      "url": "https://pokedaisy.com/releases/",
+      "source": "HTML",
       "free": true,
       "categories": [
         "Emulator"
@@ -704,11 +865,12 @@
       "platformSupport": [
         "android"
       ],
-      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.pokedaisy.app/icon.png",
+      "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/html/com.pokedaisy.app/icon.png",
       "screenshots": [],
       "github": {
         "downloadCount": 34755
-      }
+      },
+      "releaseApi": "https://pokedaisy.com/api/releases/v1/latest.json"
     },
     {
       "id": "com.producdevity.emureadylite",
@@ -825,6 +987,29 @@
       }
     },
     {
+      "id": "com.skyrim.ayn",
+      "name": "Skyrim Special Edition (Skyrim SE: Dual Screen)",
+      "author": "Plus-Cloud",
+      "description": "Skyrim Special Edition Android launcher with menus and map on a second screen",
+      "url": "https://github.com/Plus-Cloud/SkyrimSE-DualScreen",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 1763
+      }
+    },
+    {
       "id": "com.stormpanda.betterdualscreenassistant",
       "name": "better-dual-screen-assistant",
       "author": "stormpanda",
@@ -891,6 +1076,29 @@
       "screenshots": [],
       "github": {
         "downloadCount": 12324
+      }
+    },
+    {
+      "id": "com.ubercharged.driverdriver",
+      "name": "Driver Driver",
+      "author": "Chosen Man Studio",
+      "description": "Find and download Turnip and Adreno GPU drivers for Android emulators",
+      "url": "https://github.com/chosen-man/driver-driver",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Utilities"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 553
       }
     },
     {
@@ -1037,6 +1245,49 @@
       }
     },
     {
+      "id": "dev.asterwake.android",
+      "name": "Asterwake",
+      "author": "Link-248",
+      "description": "Nintendo Switch and Switch 2 compatibility layer for Android",
+      "url": "https://github.com/Link-248/asterwake",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 36877
+      }
+    },
+    {
+      "id": "dev.bananative.app",
+      "name": "Banana Native",
+      "author": "Wick3dPhant0m",
+      "description": "Experimental Android compatibility layer for Nintendo Switch and Switch 2 games",
+      "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+      "source": "HTML",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": []
+    },
+    {
       "id": "dev.eden.eden_emulator",
       "name": "Eden",
       "author": "eden-emu",
@@ -1170,6 +1421,29 @@
       }
     },
     {
+      "id": "dev.shulkds.client",
+      "name": "Minecraft (ShulkDS)",
+      "author": "NaiSenshin",
+      "description": "Minecraft: Java Edition rewritten in Rust for Android handhelds",
+      "url": "https://github.com/NaiSenshin/ShulkDS",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 8118
+      }
+    },
+    {
       "id": "emu.x360mobile.com",
       "name": "X360 Mobile",
       "author": "Ashnar2602",
@@ -1212,6 +1486,29 @@
       "screenshots": [],
       "github": {
         "downloadCount": 1746080
+      }
+    },
+    {
+      "id": "igawa6.dualsouls",
+      "name": "Hollow Knight (HK: Dual Souls)",
+      "author": "igawa6",
+      "description": "Hollow Knight Android port with dual-screen HUD, map, inventory, and charms",
+      "url": "https://github.com/igawa6/dualsouls",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 21296
       }
     },
     {
@@ -1261,6 +1558,29 @@
       }
     },
     {
+      "id": "io.github.acnhrecomp",
+      "name": "Animal Crossing: New Horizons (Project Dodo)",
+      "author": "Nycolazs",
+      "description": "Native Android port of Animal Crossing: New Horizons made by static recompilation",
+      "url": "https://github.com/Nycolazs/ProjectDodo",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 50596
+      }
+    },
+    {
       "id": "io.github.dakingeman.inlay",
       "name": "inlay",
       "author": "dakingeman",
@@ -1303,6 +1623,75 @@
       "screenshots": [],
       "github": {
         "downloadCount": 372947
+      }
+    },
+    {
+      "id": "io.github.maddex712.wiids",
+      "name": "WiiDS",
+      "author": "Maddex712",
+      "description": "Wii and GameCube emulator for Android handhelds with a dual-screen companion",
+      "url": "https://github.com/Maddex712/WiiDS",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "dual"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 10097
+      }
+    },
+    {
+      "id": "io.github.p3pandroid",
+      "name": "Persona 3 Portable (P3P Android)",
+      "author": "voidsx-dev",
+      "description": "Experimental native Android port of Persona 3 Portable",
+      "url": "https://github.com/voidsx-dev/p3p-android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 2272
+      }
+    },
+    {
+      "id": "io.github.p4grecomp",
+      "name": "Persona 4 Golden (P4G)",
+      "author": "nxdevxz",
+      "description": "Beta native Android port of Persona 4 Golden",
+      "url": "https://github.com/nxdevxz/p4g-android",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 13590
       }
     },
     {
@@ -1542,6 +1931,29 @@
       }
     },
     {
+      "id": "org.azahar_emu.azahar_rf",
+      "name": "Azahar RF",
+      "author": "rfandango",
+      "description": "Experimental Nintendo 3DS emulator fork for Android devices with Adreno GPUs",
+      "url": "https://github.com/rfandango/azahar-rf",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Emulator"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 0
+      }
+    },
+    {
       "id": "org.citra.emu",
       "name": "Citra",
       "author": "weihuoya",
@@ -1638,7 +2050,7 @@
       "source": "PlayStore",
       "free": true,
       "categories": [
-        "Tools"
+        "Utilities"
       ],
       "screenSupport": [
         "single"
@@ -1654,7 +2066,7 @@
       ],
       "playstore": {
         "categories": [
-          "Tools"
+          "Utilities"
         ],
         "score": 4.67,
         "downloadCount": 11234384
@@ -1725,6 +2137,29 @@
       ],
       "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/html/org.ppsspp.ppsspp/icon.png",
       "screenshots": []
+    },
+    {
+      "id": "org.recompia.pkp",
+      "name": "Pokémon Pokopia (Recompia)",
+      "author": "Dittobyte",
+      "description": "Native recompilation of Pokémon Pokopia for Android",
+      "url": "https://github.com/Dittobyte/Recompia",
+      "source": "GitHub",
+      "free": true,
+      "categories": [
+        "Decompilation"
+      ],
+      "screenSupport": [
+        "single"
+      ],
+      "platformSupport": [
+        "android"
+      ],
+      "icon": null,
+      "screenshots": [],
+      "github": {
+        "downloadCount": 404888
+      }
     },
     {
       "id": "org.retroshelf.app",
