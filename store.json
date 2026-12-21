@@ -8,15 +8,15 @@
   "featured": {
     "apps": [
       {
-        "id": "org.azahar_emu.azahar",
-        "name": "Azahar",
-        "author": "azahar-emu",
-        "description": "Nintendo 3DS emulator",
-        "url": "https://github.com/azahar-emu/azahar",
+        "id": "com.ubercharged.driverdriver",
+        "name": "Driver Driver",
+        "author": "Chosen Man Studio",
+        "description": "Find and download Turnip and Adreno GPU drivers for Android emulators",
+        "url": "https://github.com/chosen-man/driver-driver",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "Utilities"
         ],
         "screenSupport": [
           "single"
@@ -24,22 +24,22 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.azahar_emu.azahar/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.ubercharged.driverdriver/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 9809575
+          "downloadCount": 553
         }
       },
       {
-        "id": "org.vita3k.emulator",
-        "name": "Vita3K",
-        "author": "Vita3K",
-        "description": "PlayStation Vita emulator",
-        "url": "https://github.com/Vita3K/Vita3K-builds",
+        "id": "com.quantumsoul.esde_android",
+        "name": "ES-DE Android Apps",
+        "author": "BinaryQuantumSoul",
+        "description": "ES-DE system integration for Android",
+        "url": "https://github.com/BinaryQuantumSoul/esde_android_apps",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "Utilities"
         ],
         "screenSupport": [
           "single"
@@ -47,18 +47,17 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.vita3k.emulator/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.quantumsoul.esde_android/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 2206102
+          "downloadCount": 65770
         }
       },
       {
-        "id": "xyz.aethersx2.android",
-        "name": "NetherSX2",
-        "author": "Trixarian",
-        "description": "PlayStation 2 emulator",
-        "url": "https://github.com/Trixarian/NetherSX2-patch",
+        "id": "xendroid.compose",
+        "name": "Xendroid",
+        "author": "rfandango",
+        "url": "https://github.com/rfandango/XenDroid",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -70,84 +69,20 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xyz.aethersx2.android/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xendroid.compose/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 3789877
+          "downloadCount": 305169
         }
       }
     ],
     "games": [
       {
-        "id": "com.aspyr.swkotorii",
-        "name": "STAR WARS™: KOTOR II",
-        "author": "Aspyr Media, Inc.",
-        "description": "The classic Star Wars RPG is now available on Android!",
-        "url": "https://play.google.com/store/apps/details?id=com.aspyr.swkotorii",
-        "source": "PlayStore",
-        "free": false,
-        "categories": [
-          "Adventure"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/2MfIAdF2Xq7VN-T1h_OiwkPPGiGujKOpa4tbxCVn5-6PEqCB6yTqCySAAKSQ8-Q6B2PMzVc7PdDE9H7c32AW=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/kMRoQQ3yUvTbta9_W_fYVUzackoaKitohKrXOkwYc-xO16Wd_eDypVEAkdAbstfb4ciHaJ_QTPZ_e7bcHplf",
-          "https://play-lh.googleusercontent.com/gueFOl6yQKNJAOzCQUF7gZL1b0BNN47VMiST-YQIPAd9HCBtIlX8RwtFgrRY8XVIVP1GoYZqeSiWrzDNVrE7rjo",
-          "https://play-lh.googleusercontent.com/oPdP0pDs5nC6moLCdwvVnfkBywa-H3tWBLq-G71NW5xhhhY4lLVDlFCiecVkSxmxfpggivLEDi7Nl7e1J_eH"
-        ],
-        "playstore": {
-          "categories": [
-            "Adventure",
-            "Action",
-            "Casual"
-          ],
-          "score": 4.32,
-          "downloadCount": 137248
-        }
-      },
-      {
-        "id": "com.orube.liahd",
-        "name": "Lia: Hacking Destiny",
-        "author": "Orube Game Studio",
-        "description": "Fight, hack, and survive!",
-        "url": "https://play.google.com/store/apps/details?id=com.orube.liahd",
-        "source": "PlayStore",
-        "free": false,
-        "categories": [
-          "Action"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/WiMF19W01m98H6VCQorrnuswfZDm0lAfmAJwiI7ZE7pkm6-zC4d-4IcYaBTgbCoNWtaqfNlzhzVqwSf0WHxERw=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/QEgsLfeFIyqX7gBzQ8GifXbyxP7IcYiGQ0a1JcPkFxefYbuVb_kMXp87FuT5VdrS4bnxtXkYz5WZFAAuSJWvbu8",
-          "https://play-lh.googleusercontent.com/0UOIhPH9i4u9UUE1I7_4LEwTEbeI_dUws_qIy9ychJp2WCbEFLbMMRReLDMtOyue8ey6_NxC9jXr_CUcKe-Kag",
-          "https://play-lh.googleusercontent.com/mbWgp79vZl3tTWqaAaQKFnPuKadgfNQDte7H4b5pKvl3kP_eyt8pgIit7Iw4VRXCcRZvPMCJ67DFSuGbuqQMyg"
-        ],
-        "playstore": {
-          "categories": [
-            "Action"
-          ],
-          "score": 4.21,
-          "downloadCount": 18516
-        }
-      },
-      {
-        "id": "com.snapbreak.toem",
-        "name": "TOEM: A Photo Adventure",
+        "id": "com.snapbreak.lip",
+        "name": "Lost in Play",
         "author": "Snapbreak",
-        "description": "Snap photos, solve puzzles, and explore the quirky, hand-drawn world of TOEM!",
-        "url": "https://play.google.com/store/apps/details?id=com.snapbreak.toem",
+        "description": "Solve puzzles, riddles, and embark on an exciting journey of discovery!",
+        "url": "https://play.google.com/store/apps/details?id=com.snapbreak.lip",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -159,18 +94,81 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/0SU70tPQEZ3t9JfBwVyaouIlbZz6vr6AXTM6ve1i6DePPZyzMs4_gei6PT8IJ63PM2LmziLbB9AwNNYSXiHk4VA=s512",
+        "icon": "https://play-lh.googleusercontent.com/rg96rbCnVBy7lMbNuc9uIijL3S5LCob0oXGCGPu-gO5k5jnuiVkpkgLIJORQ2-ccdFWezz1Y3WzYl3q9qEWYvxY=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/nI0QvUognXFTDFJKgwNe0t4aBPR0Gq6tDbRxhA3BOyPKiiD2W281S1VfK_8y0z7rTJg6k1q5fOdsnJyoCU0kwA",
-          "https://play-lh.googleusercontent.com/UNSH9MCr3XKwXF2HTSLdTJ3lP1LZJksG3Ujtldl0iqzlRrAlu6orG5K2VYnUP13mHKMDWzhw3r6_5HL3qRNUEg",
-          "https://play-lh.googleusercontent.com/onE_itNufEvYZbes-3Pg-g93m-wp_2h95Orbn1UBiQW1YAuRH9H7HJwL47_-cfxHrG175nxEa9XKTkFe_vgEvIA"
+          "https://play-lh.googleusercontent.com/m1IISN6nlM3LQ-w4XlE3PKP2eGnMPurYvT9zgVQ17Zr1ahUpNWjV64TQeMUJ4YgQTr7GeBaMqAPQdsK0orgblw",
+          "https://play-lh.googleusercontent.com/VnsQjjtT-JKtK-fo9aoJCp9TtDU0JM2CF1Lb90BfTvyO_pd9QZXdkxhgDumt9SSj3VAJfAcxuaBlXwpy6Vi8Mw",
+          "https://play-lh.googleusercontent.com/GoqBh4PnaB1nObWmoHTisyH9M9oNv-Ib45E5CRCSZRBmimWTHt9Bg-Dyp3YQR1-blfdXfbPDz2FPwdzMc1HHwQ"
         ],
         "playstore": {
           "categories": [
-            "Adventure"
+            "Adventure",
+            "Casual"
           ],
-          "score": 4.76,
-          "downloadCount": 481423
+          "score": 4.57,
+          "downloadCount": 6882650
+        }
+      },
+      {
+        "id": "com.DifferentSense.BloomtownaDifferentStory",
+        "name": "Bloomtown: A Different Story",
+        "author": "Twin Sails Interactive",
+        "description": "Fighting demons has never been this cozy!",
+        "url": "https://play.google.com/store/apps/details?id=com.DifferentSense.BloomtownaDifferentStory",
+        "source": "PlayStore",
+        "free": true,
+        "categories": [
+          "Role Playing"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/UErSk9WQaZckKwN7luTWLm102JPblUw_L5qrPZ1ET4mgc2ElpTXs3NlS73GWM5anmFJw6l8qhOdQS9ka4iwamQ=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/HFaVy1hxT6A0vOoQqT9epvNNCIJGdiuh2bBSZsK-ZDa9ZdjMczIMOF-vWtHEgbvLKUBsOd0Ct55T1x-sjyRlnw",
+          "https://play-lh.googleusercontent.com/B3V9KlG75X8AfDp_kTCZVAGF0YVb4JvuDi0QAvpm2xq4e89N2IP1w4b0_GCpjBDMfvjRts03KGWWVw-ea4voVw",
+          "https://play-lh.googleusercontent.com/RgyDFWWQNlkSaamDi1Ohybaj_a8hpEzovUBOu2zX3bpVKI-Rymc0bGBLhsuItG4209vTCk6FKqHtiIHbxD0U"
+        ],
+        "playstore": {
+          "categories": [
+            "Role Playing"
+          ],
+          "score": 3,
+          "downloadCount": 36129
+        }
+      },
+      {
+        "id": "com.wrathbound.cygram",
+        "name": "CYGRAM - Sci-Fi Racing",
+        "author": "Wrathbound Interactive",
+        "description": "Fast, skill-based racing - Pilot high-speed Drones on epic space tracks!",
+        "url": "https://play.google.com/store/apps/details?id=com.wrathbound.cygram",
+        "source": "PlayStore",
+        "free": true,
+        "categories": [
+          "Racing"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/KtIDv6tfdGbrLA_SBOnJVmYe78qXmKemfDgM0svfc3DUEsyvEN4XyRCTdRuhhd5TulPvsYWP1NgcnpikQPXMOA=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/rK15r2L8J3tX1IZxBrVnHxhpjf-wqwMufcmlZDaeH9m7AW4sG2ZKnkuEP6fDFF92S_AHYAGgX6ooPXqX1TRzNQ",
+          "https://play-lh.googleusercontent.com/5evJFagljfFYei7UHlPU2ysRBoGyzeWMiA5QFgUkxcOq8112Df9KvQgMegu9E0akkpepCVLiOnv5wssmfdTVUg",
+          "https://play-lh.googleusercontent.com/WDm9WfoVgfBU7GyHc0JlJ9qpN3tZMSqVyKnJF2DCagFHk0xOrEJPZwsia_CRpVBmCuReiPvBmcVBzeYHKUZOlmM"
+        ],
+        "playstore": {
+          "categories": [
+            "Racing"
+          ],
+          "score": 3.85,
+          "downloadCount": 322655
         }
       }
     ]
