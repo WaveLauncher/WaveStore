@@ -8,11 +8,34 @@
   "featured": {
     "apps": [
       {
-        "id": "com.ubercharged.driverdriver",
-        "name": "Driver Driver",
-        "author": "Chosen Man Studio",
-        "description": "Find and download Turnip and Adreno GPU drivers for Android emulators",
-        "url": "https://github.com/chosen-man/driver-driver",
+        "id": "com.stormpanda.betterdualscreenassistant",
+        "name": "better-dual-screen-assistant",
+        "author": "stormpanda",
+        "description": "",
+        "url": "https://github.com/stormpanda/better-dual-screen-assistant",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Utilities"
+        ],
+        "screenSupport": [
+          "dual"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.stormpanda.betterdualscreenassistant/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 11456
+        }
+      },
+      {
+        "id": "com.termux",
+        "name": "termux-app",
+        "author": "termux",
+        "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+        "url": "https://github.com/termux/termux-app",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -24,67 +47,45 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.ubercharged.driverdriver/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.termux/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 553
+          "downloadCount": 11740315
         }
       },
       {
-        "id": "com.quantumsoul.esde_android",
-        "name": "ES-DE Android Apps",
-        "author": "BinaryQuantumSoul",
-        "description": "ES-DE system integration for Android",
-        "url": "https://github.com/BinaryQuantumSoul/esde_android_apps",
-        "source": "GitHub",
-        "free": true,
-        "categories": [
-          "Utilities"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.quantumsoul.esde_android/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 65770
-        }
-      },
-      {
-        "id": "xendroid.compose",
-        "name": "Xendroid",
-        "author": "rfandango",
-        "url": "https://github.com/rfandango/XenDroid",
+        "id": "com.khumam.gbaduo",
+        "name": "GBA Duo",
+        "author": "khumam",
+        "description": "Game Boy, Game Boy Color, and Game Boy Advance emulator with a dual-screen companion",
+        "url": "https://github.com/khumam/gba-duo",
         "source": "GitHub",
         "free": true,
         "categories": [
           "Emulator"
         ],
         "screenSupport": [
-          "single"
+          "dual"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/xendroid.compose/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.khumam.gbaduo/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 305169
+          "downloadCount": 12132
         }
       }
     ],
     "games": [
       {
-        "id": "com.snapbreak.lip",
-        "name": "Lost in Play",
-        "author": "Snapbreak",
-        "description": "Solve puzzles, riddles, and embark on an exciting journey of discovery!",
-        "url": "https://play.google.com/store/apps/details?id=com.snapbreak.lip",
+        "id": "com.aspyr.swkotorii",
+        "name": "STAR WARS™: KOTOR II",
+        "author": "Aspyr Media, Inc.",
+        "description": "The classic Star Wars RPG is now available on Android!",
+        "url": "https://play.google.com/store/apps/details?id=com.aspyr.swkotorii",
         "source": "PlayStore",
-        "free": true,
+        "free": false,
         "categories": [
           "Adventure"
         ],
@@ -94,27 +95,59 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/rg96rbCnVBy7lMbNuc9uIijL3S5LCob0oXGCGPu-gO5k5jnuiVkpkgLIJORQ2-ccdFWezz1Y3WzYl3q9qEWYvxY=s512",
+        "icon": "https://play-lh.googleusercontent.com/2MfIAdF2Xq7VN-T1h_OiwkPPGiGujKOpa4tbxCVn5-6PEqCB6yTqCySAAKSQ8-Q6B2PMzVc7PdDE9H7c32AW=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/m1IISN6nlM3LQ-w4XlE3PKP2eGnMPurYvT9zgVQ17Zr1ahUpNWjV64TQeMUJ4YgQTr7GeBaMqAPQdsK0orgblw",
-          "https://play-lh.googleusercontent.com/VnsQjjtT-JKtK-fo9aoJCp9TtDU0JM2CF1Lb90BfTvyO_pd9QZXdkxhgDumt9SSj3VAJfAcxuaBlXwpy6Vi8Mw",
-          "https://play-lh.googleusercontent.com/GoqBh4PnaB1nObWmoHTisyH9M9oNv-Ib45E5CRCSZRBmimWTHt9Bg-Dyp3YQR1-blfdXfbPDz2FPwdzMc1HHwQ"
+          "https://play-lh.googleusercontent.com/kMRoQQ3yUvTbta9_W_fYVUzackoaKitohKrXOkwYc-xO16Wd_eDypVEAkdAbstfb4ciHaJ_QTPZ_e7bcHplf",
+          "https://play-lh.googleusercontent.com/gueFOl6yQKNJAOzCQUF7gZL1b0BNN47VMiST-YQIPAd9HCBtIlX8RwtFgrRY8XVIVP1GoYZqeSiWrzDNVrE7rjo",
+          "https://play-lh.googleusercontent.com/oPdP0pDs5nC6moLCdwvVnfkBywa-H3tWBLq-G71NW5xhhhY4lLVDlFCiecVkSxmxfpggivLEDi7Nl7e1J_eH"
         ],
         "playstore": {
           "categories": [
             "Adventure",
+            "Action",
             "Casual"
           ],
-          "score": 4.57,
-          "downloadCount": 6882650
+          "score": 4.32,
+          "downloadCount": 137248
         }
       },
       {
-        "id": "com.DifferentSense.BloomtownaDifferentStory",
-        "name": "Bloomtown: A Different Story",
-        "author": "Twin Sails Interactive",
-        "description": "Fighting demons has never been this cozy!",
-        "url": "https://play.google.com/store/apps/details?id=com.DifferentSense.BloomtownaDifferentStory",
+        "id": "com.atomrpg.trudograd_mobile",
+        "name": "Trudograd",
+        "author": "ATENT GAMES LTD",
+        "description": "Trudograd set by classic cRPGs such as the early Fallout and Wasteland titles.",
+        "url": "https://play.google.com/store/apps/details?id=com.atomrpg.trudograd_mobile",
+        "source": "PlayStore",
+        "free": false,
+        "categories": [
+          "Role Playing"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/oHqHT_WkKETGohLXZVNxRewiWp80SFQdq9zuJXEmmpIIt8GiosttqzDdSf0G9JhU97Z12aW9iiWe2YecS_WXKw=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/Mx9RPTZJcNlAU-nA4Z1Memg8xViDOwJopjVtKZUhmHj1NC1qPiN0G5-NoVap6Twfmkw8ipE8Wge5OSMSC74o",
+          "https://play-lh.googleusercontent.com/GvQ-82n5DatnRkshc6TlsuC5jSPcZ7cwTapI_FaMptS9mTha1nvUQscevLBGkgrtxSmgb18cDt2ZKK7cG2h3xg",
+          "https://play-lh.googleusercontent.com/m_zovPFKechnYv-f3hiqw97UNodBBE5_8-gqvmPBLDUt7AXYXKBlu_z6TPYg1YFJ6B2A4Tm3F4WIqkhrKRfSwA"
+        ],
+        "playstore": {
+          "categories": [
+            "Role Playing"
+          ],
+          "score": 4.21,
+          "downloadCount": 4976
+        }
+      },
+      {
+        "id": "com.Just2D.DrovaMobile",
+        "name": "DROVA - Forsaken Kin",
+        "author": "DECK 13 Interactive GmbH",
+        "description": "Drova is a grim Action-RPG set in the mysticism of Celtic mythology.",
+        "url": "https://play.google.com/store/apps/details?id=com.Just2D.DrovaMobile",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -126,49 +159,18 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/UErSk9WQaZckKwN7luTWLm102JPblUw_L5qrPZ1ET4mgc2ElpTXs3NlS73GWM5anmFJw6l8qhOdQS9ka4iwamQ=s512",
+        "icon": "https://play-lh.googleusercontent.com/aPqWflsACiWNRpA1mimGYj5vFtZ3OpSAKBCmF1zR1vTz4Gp1eoHHAhgrFZZUhB4Mw84Mg-SfjTibVDKSpuyN=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/HFaVy1hxT6A0vOoQqT9epvNNCIJGdiuh2bBSZsK-ZDa9ZdjMczIMOF-vWtHEgbvLKUBsOd0Ct55T1x-sjyRlnw",
-          "https://play-lh.googleusercontent.com/B3V9KlG75X8AfDp_kTCZVAGF0YVb4JvuDi0QAvpm2xq4e89N2IP1w4b0_GCpjBDMfvjRts03KGWWVw-ea4voVw",
-          "https://play-lh.googleusercontent.com/RgyDFWWQNlkSaamDi1Ohybaj_a8hpEzovUBOu2zX3bpVKI-Rymc0bGBLhsuItG4209vTCk6FKqHtiIHbxD0U"
+          "https://play-lh.googleusercontent.com/roog1X6uIGskhMFAFnZpzJPtZPSIdn7wByDpVEkFgUCZeU1p9QM9q96UzK65qXQU1ZccS5vdZ44H5BRz3Uf6",
+          "https://play-lh.googleusercontent.com/FQsHmAz7cWsi-S9mybv-J-oa84nCMG8OwZHLxR7adFiFoPIpKgFW1ZsKtruZYWMzDN4gYG3To45WyodDKIFK",
+          "https://play-lh.googleusercontent.com/y9HX5NyNHMXvndP-fA9gtf2edEnmj0bzBE-bvz42ed5fkt-Xifp9I5NlM9sNoS8YSM4gIAaey799TYwBjKaO"
         ],
         "playstore": {
           "categories": [
             "Role Playing"
           ],
-          "score": 3,
-          "downloadCount": 36129
-        }
-      },
-      {
-        "id": "com.wrathbound.cygram",
-        "name": "CYGRAM - Sci-Fi Racing",
-        "author": "Wrathbound Interactive",
-        "description": "Fast, skill-based racing - Pilot high-speed Drones on epic space tracks!",
-        "url": "https://play.google.com/store/apps/details?id=com.wrathbound.cygram",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Racing"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/KtIDv6tfdGbrLA_SBOnJVmYe78qXmKemfDgM0svfc3DUEsyvEN4XyRCTdRuhhd5TulPvsYWP1NgcnpikQPXMOA=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/rK15r2L8J3tX1IZxBrVnHxhpjf-wqwMufcmlZDaeH9m7AW4sG2ZKnkuEP6fDFF92S_AHYAGgX6ooPXqX1TRzNQ",
-          "https://play-lh.googleusercontent.com/5evJFagljfFYei7UHlPU2ysRBoGyzeWMiA5QFgUkxcOq8112Df9KvQgMegu9E0akkpepCVLiOnv5wssmfdTVUg",
-          "https://play-lh.googleusercontent.com/WDm9WfoVgfBU7GyHc0JlJ9qpN3tZMSqVyKnJF2DCagFHk0xOrEJPZwsia_CRpVBmCuReiPvBmcVBzeYHKUZOlmM"
-        ],
-        "playstore": {
-          "categories": [
-            "Racing"
-          ],
-          "score": 3.85,
-          "downloadCount": 322655
+          "score": 3.61,
+          "downloadCount": 37269
         }
       }
     ]
