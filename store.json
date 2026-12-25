@@ -8,86 +8,85 @@
   "featured": {
     "apps": [
       {
-        "id": "com.stormpanda.betterdualscreenassistant",
-        "name": "better-dual-screen-assistant",
-        "author": "stormpanda",
-        "description": "",
-        "url": "https://github.com/stormpanda/better-dual-screen-assistant",
-        "source": "GitHub",
-        "free": true,
-        "categories": [
-          "Utilities"
-        ],
-        "screenSupport": [
-          "dual"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.stormpanda.betterdualscreenassistant/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 11456
-        }
-      },
-      {
-        "id": "com.termux",
-        "name": "termux-app",
-        "author": "termux",
-        "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-        "url": "https://github.com/termux/termux-app",
-        "source": "GitHub",
-        "free": true,
-        "categories": [
-          "Utilities"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.termux/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 11740315
-        }
-      },
-      {
-        "id": "com.khumam.gbaduo",
-        "name": "GBA Duo",
-        "author": "khumam",
-        "description": "Game Boy, Game Boy Color, and Game Boy Advance emulator with a dual-screen companion",
-        "url": "https://github.com/khumam/gba-duo",
+        "id": "org.azahar_emu.azahar",
+        "name": "Azahar",
+        "author": "azahar-emu",
+        "description": "Nintendo 3DS emulator",
+        "url": "https://github.com/azahar-emu/azahar",
         "source": "GitHub",
         "free": true,
         "categories": [
           "Emulator"
         ],
         "screenSupport": [
-          "dual"
+          "single"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.khumam.gbaduo/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.azahar_emu.azahar/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 12132
+          "downloadCount": 9809575
+        }
+      },
+      {
+        "id": "org.retroshelf.app",
+        "name": "retroshelf",
+        "author": "retroshelf-org",
+        "description": "Logs emulator sessions and uploads them to a retroshelf profile",
+        "url": "https://github.com/retroshelf-org/android",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Utilities"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.retroshelf.app/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 1465
+        }
+      },
+      {
+        "id": "io.navivani.swiff",
+        "name": "Swiff",
+        "author": "NaviVani",
+        "url": "https://github.com/NaviVani-dev/Swiff",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Emulator"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.navivani.swiff/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 64537
         }
       }
     ],
     "games": [
       {
-        "id": "com.aspyr.swkotorii",
-        "name": "STAR WARS™: KOTOR II",
-        "author": "Aspyr Media, Inc.",
-        "description": "The classic Star Wars RPG is now available on Android!",
-        "url": "https://play.google.com/store/apps/details?id=com.aspyr.swkotorii",
+        "id": "com.camouflaj.republique",
+        "name": "République",
+        "author": "Camouflaj Holdings Inc",
+        "description": "Uncover the perils of surveillance in the stealth-action thriller, République.",
+        "url": "https://play.google.com/store/apps/details?id=com.camouflaj.republique",
         "source": "PlayStore",
-        "free": false,
+        "free": true,
         "categories": [
-          "Adventure"
+          "Action"
         ],
         "screenSupport": [
           "single"
@@ -95,59 +94,27 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/2MfIAdF2Xq7VN-T1h_OiwkPPGiGujKOpa4tbxCVn5-6PEqCB6yTqCySAAKSQ8-Q6B2PMzVc7PdDE9H7c32AW=s512",
+        "icon": "https://play-lh.googleusercontent.com/YayKzfBEww7obl8ckpOGwGUL8F5j7DMX_j3ERJCoY3gCpSBVMycPMKeb16DHbHLpLmij-SFZCaf_wMmtKGqz3g=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/kMRoQQ3yUvTbta9_W_fYVUzackoaKitohKrXOkwYc-xO16Wd_eDypVEAkdAbstfb4ciHaJ_QTPZ_e7bcHplf",
-          "https://play-lh.googleusercontent.com/gueFOl6yQKNJAOzCQUF7gZL1b0BNN47VMiST-YQIPAd9HCBtIlX8RwtFgrRY8XVIVP1GoYZqeSiWrzDNVrE7rjo",
-          "https://play-lh.googleusercontent.com/oPdP0pDs5nC6moLCdwvVnfkBywa-H3tWBLq-G71NW5xhhhY4lLVDlFCiecVkSxmxfpggivLEDi7Nl7e1J_eH"
+          "https://play-lh.googleusercontent.com/MQFkvPev1aMM0p2e-HhJlEd6jK7dQgBq0S7JBqib6VAHr_SETYbJDPL6F4SKth3EWztdQ43DsnIWI6Mqigad",
+          "https://play-lh.googleusercontent.com/FUCxsxld50HMA-FK6C3CVcNPEbLkNIMM6pO5xN7GvnXw9GB4GRTTeNMuX17npOYqTMN2WFH-gwDnfI2tHjHy",
+          "https://play-lh.googleusercontent.com/dXWv_MY5hUQyErq4YzhCKWysvic4aTJkoL9pYya3NGchUaalKLYgSrk70Z3c-q3rDBb4hwMwiNxUmG3rMiDKC20"
         ],
         "playstore": {
           "categories": [
-            "Adventure",
             "Action",
             "Casual"
           ],
-          "score": 4.32,
-          "downloadCount": 137248
+          "score": 4.1,
+          "downloadCount": 1846650
         }
       },
       {
-        "id": "com.atomrpg.trudograd_mobile",
-        "name": "Trudograd",
-        "author": "ATENT GAMES LTD",
-        "description": "Trudograd set by classic cRPGs such as the early Fallout and Wasteland titles.",
-        "url": "https://play.google.com/store/apps/details?id=com.atomrpg.trudograd_mobile",
-        "source": "PlayStore",
-        "free": false,
-        "categories": [
-          "Role Playing"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/oHqHT_WkKETGohLXZVNxRewiWp80SFQdq9zuJXEmmpIIt8GiosttqzDdSf0G9JhU97Z12aW9iiWe2YecS_WXKw=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/Mx9RPTZJcNlAU-nA4Z1Memg8xViDOwJopjVtKZUhmHj1NC1qPiN0G5-NoVap6Twfmkw8ipE8Wge5OSMSC74o",
-          "https://play-lh.googleusercontent.com/GvQ-82n5DatnRkshc6TlsuC5jSPcZ7cwTapI_FaMptS9mTha1nvUQscevLBGkgrtxSmgb18cDt2ZKK7cG2h3xg",
-          "https://play-lh.googleusercontent.com/m_zovPFKechnYv-f3hiqw97UNodBBE5_8-gqvmPBLDUt7AXYXKBlu_z6TPYg1YFJ6B2A4Tm3F4WIqkhrKRfSwA"
-        ],
-        "playstore": {
-          "categories": [
-            "Role Playing"
-          ],
-          "score": 4.21,
-          "downloadCount": 4976
-        }
-      },
-      {
-        "id": "com.Just2D.DrovaMobile",
-        "name": "DROVA - Forsaken Kin",
-        "author": "DECK 13 Interactive GmbH",
-        "description": "Drova is a grim Action-RPG set in the mysticism of Celtic mythology.",
-        "url": "https://play.google.com/store/apps/details?id=com.Just2D.DrovaMobile",
+        "id": "com.RawFury.CassetteBeasts",
+        "name": "Cassette Beasts",
+        "author": "Raw Fury",
+        "description": "Using a unique Fusion System, combine any two beasts in this open-world RPG!",
+        "url": "https://play.google.com/store/apps/details?id=com.RawFury.CassetteBeasts",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -159,18 +126,49 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/aPqWflsACiWNRpA1mimGYj5vFtZ3OpSAKBCmF1zR1vTz4Gp1eoHHAhgrFZZUhB4Mw84Mg-SfjTibVDKSpuyN=s512",
+        "icon": "https://play-lh.googleusercontent.com/H2dvC8WfA1z3NHZav0nkn4vFiEwJZtHfx_cETI2IpMJ9W7B_M_kmGgjKawoTq9iNvZcmw5MLlgd2PnNCm2G1=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/roog1X6uIGskhMFAFnZpzJPtZPSIdn7wByDpVEkFgUCZeU1p9QM9q96UzK65qXQU1ZccS5vdZ44H5BRz3Uf6",
-          "https://play-lh.googleusercontent.com/FQsHmAz7cWsi-S9mybv-J-oa84nCMG8OwZHLxR7adFiFoPIpKgFW1ZsKtruZYWMzDN4gYG3To45WyodDKIFK",
-          "https://play-lh.googleusercontent.com/y9HX5NyNHMXvndP-fA9gtf2edEnmj0bzBE-bvz42ed5fkt-Xifp9I5NlM9sNoS8YSM4gIAaey799TYwBjKaO"
+          "https://play-lh.googleusercontent.com/xRjGAh-e3gCbXjzTTgE5YvfndkRLSY5xfwyVeWfWaTAdTnhzl4kr2fpaos7rTIIfsNo90rYHKIkR-0rzSWcDSg",
+          "https://play-lh.googleusercontent.com/m4Y5i0YiZPnEATrYWxqTw2oA76W6mNibbfxqxTcRHwJWZI9OKGfihBvZWdL9ZApAjy54UM7C_3JMnqKKjDo",
+          "https://play-lh.googleusercontent.com/xaYv2A04bdDNscy5ANc--USzfXt770swPs0KIGi7gYrhYbPWBUi4RNThDt7qsBfHKBPnNvI-XSe3qh2A8URiAw"
         ],
         "playstore": {
           "categories": [
             "Role Playing"
           ],
-          "score": 3.61,
-          "downloadCount": 37269
+          "score": 2.93,
+          "downloadCount": 149732
+        }
+      },
+      {
+        "id": "com.thegamekitchen.blasphemousmobile",
+        "name": "Blasphemous",
+        "author": "The Game Kitchen",
+        "description": "Brutal action-platformer",
+        "url": "https://play.google.com/store/apps/details?id=com.thegamekitchen.blasphemousmobile",
+        "source": "PlayStore",
+        "free": false,
+        "categories": [
+          "Action"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/BSalE_GPl9Tx_mAtd5vH_3PEb_rL5Xm_U2GnvWBk8SOxCwO2jDGoebgVBiPa5ah66FQioDpZAFihDMq3DYk2vw=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/BvZdGMkEMDILTeiEAsmaGgB1ouS0TB3GHDQZ_IN9DiyQyY5ymO1WbZuG2e8QfFy_O5j3qr41SdBy8D7l945adw",
+          "https://play-lh.googleusercontent.com/m4JYBXzpxXEkqwMoqNeyYsaQV1c6PWjLponKdpJBYpowHIsDZGwvf5_J-1CjRkXY_hzlbZ1I3SUm9fHRmjiT",
+          "https://play-lh.googleusercontent.com/ITD4Iey6Wb3CW2MPioAoaYJEZ6bedsHGJnr325DPlj5O3Vh7Qu6WqsWT5l0_pBQhPATg16_o875jePTxPDdvNg"
+        ],
+        "playstore": {
+          "categories": [
+            "Action"
+          ],
+          "score": 4.43,
+          "downloadCount": 82534
         }
       }
     ]
