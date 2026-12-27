@@ -8,34 +8,33 @@
   "featured": {
     "apps": [
       {
-        "id": "org.azahar_emu.azahar",
-        "name": "Azahar",
-        "author": "azahar-emu",
-        "description": "Nintendo 3DS emulator",
-        "url": "https://github.com/azahar-emu/azahar",
+        "id": "com.emulnk",
+        "name": "Emulnk",
+        "author": "EmuLnk",
+        "url": "https://github.com/EmuLnk/emulnk",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "Utilities"
         ],
         "screenSupport": [
-          "single"
+          "dual"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.azahar_emu.azahar/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.emulnk/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 9809575
+          "downloadCount": 14201
         }
       },
       {
-        "id": "org.retroshelf.app",
-        "name": "retroshelf",
-        "author": "retroshelf-org",
-        "description": "Logs emulator sessions and uploads them to a retroshelf profile",
-        "url": "https://github.com/retroshelf-org/android",
+        "id": "org.padboard.keyboard",
+        "name": "PadBoard",
+        "author": "silasdv",
+        "description": "A vibecoded, open-source Android keyboard for gamepads and handhelds. Nintendo, Xbox and PlayStation layouts.",
+        "url": "https://github.com/silasdv/PadBoard",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -47,21 +46,21 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.retroshelf.app/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.padboard.keyboard/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 1465
+          "downloadCount": 153
         }
       },
       {
-        "id": "io.navivani.swiff",
-        "name": "Swiff",
-        "author": "NaviVani",
-        "url": "https://github.com/NaviVani-dev/Swiff",
+        "id": "com.droiddeck.launcher",
+        "name": "Droiddeck",
+        "author": "Droid-Deck",
+        "url": "https://github.com/Droid-Deck/DroidDeck",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Emulator"
+          "PC Emulation"
         ],
         "screenSupport": [
           "single"
@@ -69,24 +68,24 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/io.navivani.swiff/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.droiddeck.launcher/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 64537
+          "downloadCount": 2312373
         }
       }
     ],
     "games": [
       {
-        "id": "com.camouflaj.republique",
-        "name": "République",
-        "author": "Camouflaj Holdings Inc",
-        "description": "Uncover the perils of surveillance in the stealth-action thriller, République.",
-        "url": "https://play.google.com/store/apps/details?id=com.camouflaj.republique",
+        "id": "com.subsoap.fsr",
+        "name": "Faerie Solitaire Remastered",
+        "author": "Subsoap.com",
+        "description": "Enjoy the magic and fun of Faerie Solitaire in fully remade form!",
+        "url": "https://play.google.com/store/apps/details?id=com.subsoap.fsr",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Action"
+          "Card"
         ],
         "screenSupport": [
           "single"
@@ -94,31 +93,31 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/YayKzfBEww7obl8ckpOGwGUL8F5j7DMX_j3ERJCoY3gCpSBVMycPMKeb16DHbHLpLmij-SFZCaf_wMmtKGqz3g=s512",
+        "icon": "https://play-lh.googleusercontent.com/BnMg41nBKINEHIcoBmR6xpM0Hae0PMFbBMtMNUjn0kJulIPD-nvYmWrEIDc6zkxPUKwUcDXIUavMiinU3KES=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/MQFkvPev1aMM0p2e-HhJlEd6jK7dQgBq0S7JBqib6VAHr_SETYbJDPL6F4SKth3EWztdQ43DsnIWI6Mqigad",
-          "https://play-lh.googleusercontent.com/FUCxsxld50HMA-FK6C3CVcNPEbLkNIMM6pO5xN7GvnXw9GB4GRTTeNMuX17npOYqTMN2WFH-gwDnfI2tHjHy",
-          "https://play-lh.googleusercontent.com/dXWv_MY5hUQyErq4YzhCKWysvic4aTJkoL9pYya3NGchUaalKLYgSrk70Z3c-q3rDBb4hwMwiNxUmG3rMiDKC20"
+          "https://play-lh.googleusercontent.com/z8QfjqVxmON7pndQaanm8XsN1Xr8ZqTH7M20L265IDSfPXEeLTqAzO1ykpueqABQZCcNXATQKrcvf4GyRlQ91A",
+          "https://play-lh.googleusercontent.com/xjxtHp1wJ20ZJ-MSyvZFRSSf41CqhD3IqCiyxhPGBpcMKwdUx9CcOZ2CibCU6hThkLD_bHwtz2Ni7IBN9ASdEw",
+          "https://play-lh.googleusercontent.com/QAUXkuO1-K318yFjI0wvcU5ds1yfcyz6UtRR16pPBNn1VjpAr-tAC4FeKWvnDyd5kuZfUI_u7rTE6dtEqr56pg"
         ],
         "playstore": {
           "categories": [
-            "Action",
+            "Card",
             "Casual"
           ],
-          "score": 4.1,
-          "downloadCount": 1846650
+          "score": 4.67,
+          "downloadCount": 9213
         }
       },
       {
-        "id": "com.RawFury.CassetteBeasts",
-        "name": "Cassette Beasts",
-        "author": "Raw Fury",
-        "description": "Using a unique Fusion System, combine any two beasts in this open-world RPG!",
-        "url": "https://play.google.com/store/apps/details?id=com.RawFury.CassetteBeasts",
+        "id": "com.toppluva.grandmountain2",
+        "name": "Grand Mountain Adventure 2",
+        "author": "Toppluva AB",
+        "description": "An open-world skiing and snowboarding adventure.",
+        "url": "https://play.google.com/store/apps/details?id=com.toppluva.grandmountain2",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Role Playing"
+          "Sports"
         ],
         "screenSupport": [
           "single"
@@ -126,30 +125,30 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/H2dvC8WfA1z3NHZav0nkn4vFiEwJZtHfx_cETI2IpMJ9W7B_M_kmGgjKawoTq9iNvZcmw5MLlgd2PnNCm2G1=s512",
+        "icon": "https://play-lh.googleusercontent.com/QipLaaP7jJtYmryKeDItPSDA_nwXYKmNimTVwJz3iGFlz4MrL9zzJCQ6SnlHGuQgqLCUfq1201ZtzIjoN5Ku6A=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/xRjGAh-e3gCbXjzTTgE5YvfndkRLSY5xfwyVeWfWaTAdTnhzl4kr2fpaos7rTIIfsNo90rYHKIkR-0rzSWcDSg",
-          "https://play-lh.googleusercontent.com/m4Y5i0YiZPnEATrYWxqTw2oA76W6mNibbfxqxTcRHwJWZI9OKGfihBvZWdL9ZApAjy54UM7C_3JMnqKKjDo",
-          "https://play-lh.googleusercontent.com/xaYv2A04bdDNscy5ANc--USzfXt770swPs0KIGi7gYrhYbPWBUi4RNThDt7qsBfHKBPnNvI-XSe3qh2A8URiAw"
+          "https://play-lh.googleusercontent.com/pI4vfo28vhwR9FzDFPG3qJ8M-x5Fh6WraO51kLaPrvK1wReX9O4Cil5I5BBDH7s-6gchyRVoTu4ewTr7GbANcA",
+          "https://play-lh.googleusercontent.com/7cFpUt30RJ_BjWys81JoHPXUZlZ6MUNeKdyLGx6gcQ2S-OgqIR0sCSknMEZZw_piwU71vj3KleerdohiLcan",
+          "https://play-lh.googleusercontent.com/FXadTFqU-Tvn_LXwdrqjP-Z0Gl5a_kUwOYD3_6Xd5N8nBs4ZLv2EWO39LPsMNUncz1AgaTdbEE_6dVFLb-oc0d0"
         ],
         "playstore": {
           "categories": [
-            "Role Playing"
+            "Sports"
           ],
-          "score": 2.93,
-          "downloadCount": 149732
+          "score": 4.42,
+          "downloadCount": 3190975
         }
       },
       {
-        "id": "com.thegamekitchen.blasphemousmobile",
-        "name": "Blasphemous",
-        "author": "The Game Kitchen",
-        "description": "Brutal action-platformer",
-        "url": "https://play.google.com/store/apps/details?id=com.thegamekitchen.blasphemousmobile",
+        "id": "com.playdigious.sor4",
+        "name": "Streets of Rage 4",
+        "author": "Playdigious",
+        "description": "Punch your way through the Streets of Rage once again!",
+        "url": "https://play.google.com/store/apps/details?id=com.playdigious.sor4",
         "source": "PlayStore",
         "free": false,
         "categories": [
-          "Action"
+          "Arcade"
         ],
         "screenSupport": [
           "single"
@@ -157,18 +156,19 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/BSalE_GPl9Tx_mAtd5vH_3PEb_rL5Xm_U2GnvWBk8SOxCwO2jDGoebgVBiPa5ah66FQioDpZAFihDMq3DYk2vw=s512",
+        "icon": "https://play-lh.googleusercontent.com/fP7atrfDcPJVgFSuY5bmfx4kbvdu2-wfrwcJaHy4XZU5piyxYpKJaulXPXrWcv5DB3Mh-xF2QYI71xV7675g=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/BvZdGMkEMDILTeiEAsmaGgB1ouS0TB3GHDQZ_IN9DiyQyY5ymO1WbZuG2e8QfFy_O5j3qr41SdBy8D7l945adw",
-          "https://play-lh.googleusercontent.com/m4JYBXzpxXEkqwMoqNeyYsaQV1c6PWjLponKdpJBYpowHIsDZGwvf5_J-1CjRkXY_hzlbZ1I3SUm9fHRmjiT",
-          "https://play-lh.googleusercontent.com/ITD4Iey6Wb3CW2MPioAoaYJEZ6bedsHGJnr325DPlj5O3Vh7Qu6WqsWT5l0_pBQhPATg16_o875jePTxPDdvNg"
+          "https://play-lh.googleusercontent.com/cBB6zk5enYN2psrCQ-kxnjnpszuGHf615K8xjRclbsZUMlCQhdd3s8t0TYiJ4kUjPjTNaTpQE9miqV1PMAMlCg",
+          "https://play-lh.googleusercontent.com/oXgmCZ08QWEuhK7njdmYmUOi3rneej5y19UAkoyAz5EB-mKGIL2EwuEtN6_3ZkkHYhcVHY3U7Ub742JJ3UPNTg",
+          "https://play-lh.googleusercontent.com/UE87aMhCZp4XkdXx_-EGXDFtdRB2w6F_0Yt71jdzNEhGvCye5eHukHRlbZYLmTqEpAVvHLdHp2Jr10ER-hov"
         ],
         "playstore": {
           "categories": [
+            "Arcade",
             "Action"
           ],
-          "score": 4.43,
-          "downloadCount": 82534
+          "score": 4.83,
+          "downloadCount": 266302
         }
       }
     ]
