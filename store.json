@@ -8,33 +8,37 @@
   "featured": {
     "apps": [
       {
-        "id": "com.emulnk",
-        "name": "Emulnk",
-        "author": "EmuLnk",
-        "url": "https://github.com/EmuLnk/emulnk",
+        "id": "com.izzy2lost.x1box",
+        "name": "Xemu Android",
+        "author": "izzy2lost",
+        "url": "https://github.com/izzy2lost/xemu",
         "source": "GitHub",
         "free": true,
         "categories": [
-          "Utilities"
+          "Emulator"
         ],
         "screenSupport": [
-          "dual"
+          "single"
         ],
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.emulnk/icon.png",
-        "screenshots": [],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.izzy2lost.x1box/icon.png",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/xpQRmZ3CElL9E7mUlVGXn8FDcsuFaHplxCnznFyaN2zWuhxTUjQH-kAIgsKbv93FsTp2hS4uVRubLAr0mjx_ExE",
+          "https://play-lh.googleusercontent.com/Qyl14Zm3aheAbucDi1nBL13i7jB6Og2nObrjbeNd2xzwjwJnMf2JM1pYJIRzgCiRlJdyT7LGAvXpq0RB8Zwsj3E",
+          "https://play-lh.googleusercontent.com/HjSIkePiTA3T1DznNTWzRlAHRzX1TkLDshTm_zEtv3twGrQ2qGUhxeEch5DIpimYEBUU4WTVM2mtuwiqS4MyJw"
+        ],
         "github": {
-          "downloadCount": 14201
+          "downloadCount": 257911
         }
       },
       {
-        "id": "org.padboard.keyboard",
-        "name": "PadBoard",
-        "author": "silasdv",
-        "description": "A vibecoded, open-source Android keyboard for gamepads and handhelds. Nintendo, Xbox and PlayStation layouts.",
-        "url": "https://github.com/silasdv/PadBoard",
+        "id": "de.langerhans.odintools",
+        "name": "OdinTools",
+        "author": "langerhans",
+        "description": "AYN Odin handheld system tweaks",
+        "url": "https://github.com/langerhans/OdinTools",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -46,21 +50,22 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/org.padboard.keyboard/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/de.langerhans.odintools/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 153
+          "downloadCount": 125133
         }
       },
       {
-        "id": "com.droiddeck.launcher",
-        "name": "Droiddeck",
-        "author": "Droid-Deck",
-        "url": "https://github.com/Droid-Deck/DroidDeck",
-        "source": "GitHub",
+        "id": "com.plexapp.android",
+        "name": "Plex",
+        "author": "Plex, Inc.",
+        "description": "Watch tons of movies & TV shows at no cost and see what's trending in streaming.",
+        "url": "https://play.google.com/store/apps/details?id=com.plexapp.android",
+        "source": "PlayStore",
         "free": true,
         "categories": [
-          "PC Emulation"
+          "Media"
         ],
         "screenSupport": [
           "single"
@@ -68,87 +73,32 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.droiddeck.launcher/icon.png",
-        "screenshots": [],
-        "github": {
-          "downloadCount": 2312373
+        "icon": "https://play-lh.googleusercontent.com/0-rSvTIYVEveysANiSS5FITkkD-kpe6TG91nJRy7ht2J0BHlPWXiGaMcDRYUOwTVuZsE4-HyI-qSL0KkNEvQ=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/lZdaVSfi16oq2gb-zIk8PHpmC3lQyzEgQtZdCnDiJevRWDOCZHYHVidoIkdZOhl7YU2DDvKxUwOVlvad96KoYgE",
+          "https://play-lh.googleusercontent.com/TtevC3ncDwdGar9NVWQRnU46eVy-NRR9X3S-XdbfSEpzy6wTdz5LzLwYxGhAV5i45FcBUhrj-IN8jBnHds3T9pc",
+          "https://play-lh.googleusercontent.com/bmplSV64QXkjxR8g-1FwSsBCgh4myKPM9obvHpvEctJnofH8xyUzBknUq2gKX2GJYNF_T089oHfrd7dJFaCr"
+        ],
+        "playstore": {
+          "categories": [
+            "Entertainment"
+          ],
+          "score": 3.52,
+          "downloadCount": 115403389
         }
       }
     ],
     "games": [
       {
-        "id": "com.subsoap.fsr",
-        "name": "Faerie Solitaire Remastered",
-        "author": "Subsoap.com",
-        "description": "Enjoy the magic and fun of Faerie Solitaire in fully remade form!",
-        "url": "https://play.google.com/store/apps/details?id=com.subsoap.fsr",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Card"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/BnMg41nBKINEHIcoBmR6xpM0Hae0PMFbBMtMNUjn0kJulIPD-nvYmWrEIDc6zkxPUKwUcDXIUavMiinU3KES=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/z8QfjqVxmON7pndQaanm8XsN1Xr8ZqTH7M20L265IDSfPXEeLTqAzO1ykpueqABQZCcNXATQKrcvf4GyRlQ91A",
-          "https://play-lh.googleusercontent.com/xjxtHp1wJ20ZJ-MSyvZFRSSf41CqhD3IqCiyxhPGBpcMKwdUx9CcOZ2CibCU6hThkLD_bHwtz2Ni7IBN9ASdEw",
-          "https://play-lh.googleusercontent.com/QAUXkuO1-K318yFjI0wvcU5ds1yfcyz6UtRR16pPBNn1VjpAr-tAC4FeKWvnDyd5kuZfUI_u7rTE6dtEqr56pg"
-        ],
-        "playstore": {
-          "categories": [
-            "Card",
-            "Casual"
-          ],
-          "score": 4.67,
-          "downloadCount": 9213
-        }
-      },
-      {
-        "id": "com.toppluva.grandmountain2",
-        "name": "Grand Mountain Adventure 2",
-        "author": "Toppluva AB",
-        "description": "An open-world skiing and snowboarding adventure.",
-        "url": "https://play.google.com/store/apps/details?id=com.toppluva.grandmountain2",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Sports"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/QipLaaP7jJtYmryKeDItPSDA_nwXYKmNimTVwJz3iGFlz4MrL9zzJCQ6SnlHGuQgqLCUfq1201ZtzIjoN5Ku6A=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/pI4vfo28vhwR9FzDFPG3qJ8M-x5Fh6WraO51kLaPrvK1wReX9O4Cil5I5BBDH7s-6gchyRVoTu4ewTr7GbANcA",
-          "https://play-lh.googleusercontent.com/7cFpUt30RJ_BjWys81JoHPXUZlZ6MUNeKdyLGx6gcQ2S-OgqIR0sCSknMEZZw_piwU71vj3KleerdohiLcan",
-          "https://play-lh.googleusercontent.com/FXadTFqU-Tvn_LXwdrqjP-Z0Gl5a_kUwOYD3_6Xd5N8nBs4ZLv2EWO39LPsMNUncz1AgaTdbEE_6dVFLb-oc0d0"
-        ],
-        "playstore": {
-          "categories": [
-            "Sports"
-          ],
-          "score": 4.42,
-          "downloadCount": 3190975
-        }
-      },
-      {
-        "id": "com.playdigious.sor4",
-        "name": "Streets of Rage 4",
-        "author": "Playdigious",
-        "description": "Punch your way through the Streets of Rage once again!",
-        "url": "https://play.google.com/store/apps/details?id=com.playdigious.sor4",
+        "id": "com.thylacinestudios.siralimultimate",
+        "name": "Siralim Ultimate",
+        "author": "Thylacine Studios, LLC",
+        "description": "Monster-catching, dungeon-crawling RPG with a ridiculous amount of depth.",
+        "url": "https://play.google.com/store/apps/details?id=com.thylacinestudios.siralimultimate",
         "source": "PlayStore",
         "free": false,
         "categories": [
-          "Arcade"
+          "Role Playing"
         ],
         "screenSupport": [
           "single"
@@ -156,19 +106,81 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/fP7atrfDcPJVgFSuY5bmfx4kbvdu2-wfrwcJaHy4XZU5piyxYpKJaulXPXrWcv5DB3Mh-xF2QYI71xV7675g=s512",
+        "icon": "https://play-lh.googleusercontent.com/XnlGLBz_XIZQwzND1Ullh1Wj-3kkohCfoHxZsI5lyYxkMR5TIhKIlEO-b_2qChhf9XmuvvaBNEJRaaavf6IIig=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/cBB6zk5enYN2psrCQ-kxnjnpszuGHf615K8xjRclbsZUMlCQhdd3s8t0TYiJ4kUjPjTNaTpQE9miqV1PMAMlCg",
-          "https://play-lh.googleusercontent.com/oXgmCZ08QWEuhK7njdmYmUOi3rneej5y19UAkoyAz5EB-mKGIL2EwuEtN6_3ZkkHYhcVHY3U7Ub742JJ3UPNTg",
-          "https://play-lh.googleusercontent.com/UE87aMhCZp4XkdXx_-EGXDFtdRB2w6F_0Yt71jdzNEhGvCye5eHukHRlbZYLmTqEpAVvHLdHp2Jr10ER-hov"
+          "https://play-lh.googleusercontent.com/LBGMLqLkKu3xqtgUR0cizWl8k7EbDqfOaZKseCB8l4zG5FnS6NgDfVAk1Z7wQNc-QRKjPTIWfG12j0eqtrSE",
+          "https://play-lh.googleusercontent.com/IuialvWYu6tBatBt8mo75UBvdfnXZ7J9d2YBKI8xCckXKT6ZDV6UtxveA7IuMTZHj23VKc17Cqh98ztcN1PVjA",
+          "https://play-lh.googleusercontent.com/H1qG2NNSJ-syZb0XOdxrhqUWBVCASIU0hVMQgo7XgeMPzMQgPi5H-qNp2eHmTxSH12vGlnEKHhutWolMFKz9uQ"
         ],
         "playstore": {
           "categories": [
-            "Arcade",
-            "Action"
+            "Role Playing"
           ],
-          "score": 4.83,
-          "downloadCount": 266302
+          "score": 4.68,
+          "downloadCount": 38467
+        }
+      },
+      {
+        "id": "brownmonster.app.game.rushrally2",
+        "name": "Rush Rally 2",
+        "author": "Brownmonster Limited",
+        "description": "The best rally racing game on mobile!",
+        "url": "https://play.google.com/store/apps/details?id=brownmonster.app.game.rushrally2",
+        "source": "PlayStore",
+        "free": false,
+        "categories": [
+          "Racing"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/kTK3PqnxmZAhrokh_OHaMcXoDG6EO1wAF4fG8XXqCUyCb7T0pgogwQED_S3Gwsyu23SXr2rk1GgMpAndiuA7=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/UCkG8COMYzar9VPcWP3wXKioaj24ENpm_DcaFXqJygKr2JvvF-L6Izn-uGUek3mC_9uIlYBNreXNFySIEy_r",
+          "https://play-lh.googleusercontent.com/XlxsuBnPcrNC65B8nl7SAV3gfiRLc39cNaZUhx4Kg1dBovixcDtLB_Ly24sJL7ZYq7NPJjzX0F8-r2VEGHBS_w",
+          "https://play-lh.googleusercontent.com/RGDfU0zJyBqunwf8Upk-XtHlmfRgcFXOHFPjphdemHSUgtrazRpNM8inRXMlMZCw1mNyDBMdwm2asbJiDaDAHf0"
+        ],
+        "playstore": {
+          "categories": [
+            "Racing"
+          ],
+          "score": 3.96,
+          "downloadCount": 552544
+        }
+      },
+      {
+        "id": "com.pixelbite.sm3",
+        "name": "Space Marshals 3",
+        "author": "Pixelbite",
+        "description": "A sci-fi wild west adventure in outer space!",
+        "url": "https://play.google.com/store/apps/details?id=com.pixelbite.sm3",
+        "source": "PlayStore",
+        "free": true,
+        "categories": [
+          "Action"
+        ],
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://play-lh.googleusercontent.com/mipe-kv6wAKciVt7sG5RYNk_G8h1KXh0bDaFfMEwM5KZ8zHYdsnaBRg4BfcPzqChlGZAGmdeJbrwldjKJSgq=s512",
+        "screenshots": [
+          "https://play-lh.googleusercontent.com/ACpZyHh9ikuMNoc3FA6NQRQbOds5PNTqXoYTsqaV6MggD7Va0E5VD4FlZQXHZW8gngGMZKYbSTixolkCCWS84fM",
+          "https://play-lh.googleusercontent.com/5wb-LByZ4jq1Eo8ZMw3TA8M1Jdw86g1SoAG8IyIPd65qdfr05eDDYJw4BNmyVaU0PXkSk6IOm1vVIjQWwdeW3oY",
+          "https://play-lh.googleusercontent.com/MMo5JlXGOYsud_7MuBeahvjtALh7Y1vgdUDxuhcFdJxlCDbG2AZ24UcanWV9MMcZi0jAFMJq-qYa0N5sAQgh-Q"
+        ],
+        "playstore": {
+          "categories": [
+            "Action",
+            "Casual"
+          ],
+          "score": 4.13,
+          "downloadCount": 1297231
         }
       }
     ]
