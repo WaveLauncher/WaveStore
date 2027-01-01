@@ -8,42 +8,11 @@
   "featured": {
     "apps": [
       {
-        "id": "com.nvidia.geforcenow",
-        "name": "GeForce NOW",
-        "author": "NVIDIA",
-        "description": "GEFORCE RTX-POWERED CLOUD GAMING",
-        "url": "https://play.google.com/store/apps/details?id=com.nvidia.geforcenow",
-        "source": "PlayStore",
-        "free": true,
-        "categories": [
-          "Streaming"
-        ],
-        "screenSupport": [
-          "single"
-        ],
-        "platformSupport": [
-          "android"
-        ],
-        "icon": "https://play-lh.googleusercontent.com/lpJSHUmG-bcaB2oOxSuMhRtE53lZzEUDlEPWLP0on5wM717EuBXAH4Z9nF329QVl9v7-DJTM7CFGeST5qBk=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/CveGdojJpXGMFRixKUm32ykPJrxMCtMnvwgg0ujDpMdMNtVGA5dRjvMAbHVnpopT9Nm9IDyeAzgqZkJXCbTpfA",
-          "https://play-lh.googleusercontent.com/p44CI4b15tGOhiTL4PiBmxhqQpHAd0YJxAs_hGjyfkEJ96vfWeiq-JPM3sron9acdZqft8JoYTu98uVB1cxOtg",
-          "https://play-lh.googleusercontent.com/fa_ZqxPlSYl-9B8SKThlVKZ-Ekf2g8bY9EpKL3TTfu10KFeD9jyQysOK_6V2HooRLBIS9HoCalmmOFzOrgWqwIU"
-        ],
-        "playstore": {
-          "categories": [
-            "Entertainment"
-          ],
-          "score": 3.55,
-          "downloadCount": 29535093
-        }
-      },
-      {
-        "id": "dev.lemon.lemon_emulator",
-        "name": "Lemon",
-        "author": "Ghael-V",
-        "description": "Nintendo Switch emulator for Adreno GPUs",
-        "url": "https://github.com/Ghael-V/Lemon-Project",
+        "id": "net.rpcsx",
+        "name": "RPCSX",
+        "author": "RPCSX",
+        "description": "PlayStation 4 emulator",
+        "url": "https://github.com/RPCSX/rpcsx-ui-android",
         "source": "GitHub",
         "free": true,
         "categories": [
@@ -55,22 +24,21 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/dev.lemon.lemon_emulator/icon.png",
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/net.rpcsx/icon.png",
         "screenshots": [],
         "github": {
-          "downloadCount": 62055
+          "downloadCount": 882307
         }
       },
       {
-        "id": "org.videolan.vlc",
-        "name": "VLC",
-        "author": "Videolabs",
-        "description": "VLC for Android is the best open source video and music player, fast and easy!",
-        "url": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
-        "source": "PlayStore",
+        "id": "emu.x360mobile.com",
+        "name": "X360 Mobile",
+        "author": "Ashnar2602",
+        "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL",
+        "source": "GitHub",
         "free": true,
         "categories": [
-          "Media"
+          "Emulator"
         ],
         "screenSupport": [
           "single"
@@ -78,32 +46,47 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/BG5YwziGHjh0wvWg6VO9c3iprYa3vFww1CnNqPvFszUVxcY4yB29dy7t2jsLwwI4jAqX08_--12FmMxgNG1JFg=s512",
-        "screenshots": [
-          "https://play-lh.googleusercontent.com/u8vVjbpeniIlZkEloddea35PD1uN2B2lL_8PfHaG1Ial8tfoccUwYUt5GlzvddodpAg6uX916rwxbCfQ8JA5zw",
-          "https://play-lh.googleusercontent.com/5sYf3kkxoECTRNwl7BclPDmTyLGv3pHtLPX1FQyNE2kc-WSucddscPUGqjnqStLUlubLP7rv3UqK4uRX_-XxEjM",
-          "https://play-lh.googleusercontent.com/KIb_9NpY4K809OHPVGXrKpHexdFxP5TzCPqYC8JBbqIk5vMSfa3e0LZQyOWpTPYLPoiP8HsCV_TBCc57RLF4Sw"
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/emu.x360mobile.com/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 728409
+        }
+      },
+      {
+        "id": "com.joeysretro.joey64",
+        "name": "Joey64",
+        "author": "JoeysRetroHandhelds",
+        "description": "Nintendo 64 emulator for Android handhelds",
+        "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+        "source": "GitHub",
+        "free": true,
+        "categories": [
+          "Emulator"
         ],
-        "playstore": {
-          "categories": [
-            "Video Players & Editors"
-          ],
-          "score": 4.04,
-          "downloadCount": 513846884
+        "screenSupport": [
+          "single"
+        ],
+        "platformSupport": [
+          "android"
+        ],
+        "icon": "https://raw.githubusercontent.com/WaveLauncher/WaveStore/main/android_apps/github/com.joeysretro.joey64/icon.png",
+        "screenshots": [],
+        "github": {
+          "downloadCount": 4907
         }
       }
     ],
     "games": [
       {
-        "id": "com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform",
-        "name": "Prince of Persia: Lost Crown",
-        "author": "Ubisoft Entertainment",
-        "description": "Explore a mythic platformer!",
-        "url": "https://play.google.com/store/apps/details?id=com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform",
+        "id": "com.overthetopgames.fancypants",
+        "name": "Fancy Pants Adventures",
+        "author": "Over the Top Games",
+        "description": "Run fast! Run Fancy!",
+        "url": "https://play.google.com/store/apps/details?id=com.overthetopgames.fancypants",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Adventure"
+          "Arcade"
         ],
         "screenSupport": [
           "single"
@@ -111,27 +94,28 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/5JsI6SAmcwoIeQlJhQUHN45me7StE67dRW90AB3O6M7mdiCoPD-Rl30frqAsSItJEfehTHPBmR4rzJBvdOhhzVs=s512",
+        "icon": "https://play-lh.googleusercontent.com/TCx_u8NU40F6K8C7McBjI9qwi7t4HgZT9-HvwuWwmzFt5OkiU8wHrj7tj1I5f6DbqNoIVbKChqnKG8vr65--dg=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/Nc6V3kTjzcVenQ2-OdTksRBG2Xu56UHNQ11mKBDAObSwF_tvbcfOqGnOJYVTo-A3WwZZ1FZnHFpteGyH_qqpFw",
-          "https://play-lh.googleusercontent.com/x-pMxO_R3ZwKDZqFt_kPbjiHU_EzT7m63svFselg2xnBL4N0f9CXDMSKRw4GYpXAUYYVASSqrYVlWZZGUx3U7Q",
-          "https://play-lh.googleusercontent.com/ywBAXZ8w_N8TR2G2nDx8GeW4-R6CwKlUNo3kmW_yu8Kj311D2Pw6XuxQdNNjjYbTktF2297p9xR8M5AZyW6P"
+          "https://play-lh.googleusercontent.com/jAuJDYNlUbfOFzp3k85AHvkh3TWvSo9d8Vcm9hR0PovRmIr_JyZ0jjHCytYvbkZmKD84Oq5bveTMHjcL8Au9cw",
+          "https://play-lh.googleusercontent.com/WbuRzavdYHLSr-50f82hNGD13l5GICCJjB-ch0KKlJsbqw8d856S6eAXyZwPzRs8aMAIS91acL1ww4rSdxDlcA",
+          "https://play-lh.googleusercontent.com/MLv1zHpkfl4CnVXh0W1xfQFxlDGKgMPeyx1c5zl857IkGG0FGGzUuWN7LR7Im-_Tj9pPPHm6ym6AiPvP9svw"
         ],
         "playstore": {
           "categories": [
-            "Adventure",
-            "Action"
+            "Arcade",
+            "Action",
+            "Casual"
           ],
-          "score": 4.4,
-          "downloadCount": 1875222
+          "score": 4.47,
+          "downloadCount": 17999239
         }
       },
       {
-        "id": "com.fattoy.swordash.android",
-        "name": "Swordash",
-        "author": "FATTOY",
-        "description": "Hack & Slash x Roguelike",
-        "url": "https://play.google.com/store/apps/details?id=com.fattoy.swordash.android",
+        "id": "com.blingame.haaktestb",
+        "name": "HAAK",
+        "author": "Blingame",
+        "description": "Hook into a Metroidvania adventure of epic proportions.",
+        "url": "https://play.google.com/store/apps/details?id=com.blingame.haaktestb",
         "source": "PlayStore",
         "free": true,
         "categories": [
@@ -143,32 +127,31 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/nD6sDIvYKaXOXeRR6FeRh5eXV8tXbPYFRucSbaxGJ_KrTPjRvG4z6a4rhLB-OQitNcQTO5qJ_S54T3Zy3X5weQ=s512",
+        "icon": "https://play-lh.googleusercontent.com/Jk_Ecg_34St4WtXRJuBJofUexdPP7jAyEDzZMSXtzEuAY6CaY3hOXixz78t8RDBY-3ERKdIlOHz6yKl58-HsQak=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/KM6nD0InbB4TN-ulcQhv00up1fSPL7hvect7o1Yp3Np2DUyZHi0YGLVmRUxakAXIjwe44ttDE6f48DtqecBvKAQ",
-          "https://play-lh.googleusercontent.com/Tl9c1fjIHTDziZfpBGHRiACoM8md51iQMdK2lRbQXtaYLPDaP821UsTasZvluRtuTHXKVNCzYY_kAjfjXRu6Xw",
-          "https://play-lh.googleusercontent.com/9EhRJi8HnG_1xrQYS7jIDAeZjyLARUsCKbj_3WkTZW2NTQmv6dGnsuQc_oxaDJRZQrz5z75NGT9r8gV7iB_vyg"
+          "https://play-lh.googleusercontent.com/rAiXhc7895FDeyQigjGDmC1dI48Kh6DM7dV6I7vZ2UbQ90q_gUjZ6v0EWlfGcTB0WSRrFw7X6VnS_r-aABOGBg",
+          "https://play-lh.googleusercontent.com/38J-ofCm1QegodPLAHPwpgkQ3GtSTFnCZ84lnMRVDM5wmlaXueUq8E6nZXpAYthQsUn46hio4ncG-E4hKPmcIw",
+          "https://play-lh.googleusercontent.com/a6G-dfFrOBjW3nZTIlWVfursEk3XQV8m6AAlHqFmty-p9U531vh-LfWHBcN5sYZxh1KX9k0rCZfSeFEOvDuD"
         ],
         "playstore": {
           "categories": [
             "Action",
-            "Role Playing",
             "Casual"
           ],
-          "score": 4.47,
-          "downloadCount": 9986718
+          "score": 4.16,
+          "downloadCount": 2846809
         }
       },
       {
-        "id": "com.HoYoverse.hkrpgoversea",
-        "name": "Honkai: Star Rail",
-        "author": "COGNOSPHERE PTE. LTD.",
-        "description": "HoYoverse's cosmic adventure strategy RPG with over 100 million downloads!",
-        "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea",
+        "id": "com.ChrisMcFarland.Tallowmere2",
+        "name": "Tallowmere 2",
+        "author": "Chris McFarland",
+        "description": "Curse of the Kittens",
+        "url": "https://play.google.com/store/apps/details?id=com.ChrisMcFarland.Tallowmere2",
         "source": "PlayStore",
         "free": true,
         "categories": [
-          "Adventure"
+          "Action"
         ],
         "screenSupport": [
           "single"
@@ -176,20 +159,20 @@
         "platformSupport": [
           "android"
         ],
-        "icon": "https://play-lh.googleusercontent.com/aWrGocSA7hEuk1qAPe7L4T57LvLKrwwH26cK2_LOqxRQMQX7j3uHYojC-EKWgYEV2PdrmE0ahqvvhLhXrAGk6Q=s512",
+        "icon": "https://play-lh.googleusercontent.com/XO1BJ5L4RtVCDjvI7vrnPztYQtFSvAc282r7TlL_M-mPYuSno8NEbnjZ1jJmXtnoOZSr5NgBF8mFsHgnqwvn=s512",
         "screenshots": [
-          "https://play-lh.googleusercontent.com/j9VHfSlwJ5Z2d_OxKsvrJdVFC9w9JSvysv42iXN3eiCO6zZ70zGbjTQ0aJcNWXKh5Iyv8fXVp8p3z9fZRRwnCQ",
-          "https://play-lh.googleusercontent.com/mAieqkZZL-6nPOFc_9KOHt-mGRw46yv0QUe4CcsY4p1zCquzosjrivKR_AmzFs-dJDpzS3XQ3DWf6pwfBRxf-g",
-          "https://play-lh.googleusercontent.com/AReWCyF8qtEDJzEgMSEPQ_Bqz7_4pbxgPPNrA4VRjo98DNkq9VPbntbiIa5BXvvJbQL4Ic8tW8TEOO8jcgRRCYA"
+          "https://play-lh.googleusercontent.com/kaMbS1CdyeWv3gNtiAPM_0ekqbOTvzC9CAwkr_1dLSkFOpyuAJHeJibQqXBuRKfbXAZeMR29KwVvzsDMqWBI",
+          "https://play-lh.googleusercontent.com/5JMWd-WB1Augx9zMNlMWtJCNARR8za8JJU9UWFFZ622t1sQRJvW491Y7EazK495me-mbHUo_Hw3RmT-Ty8aaNNk",
+          "https://play-lh.googleusercontent.com/Dwn5Sh4lYpe61EB7VzsifH19Z9Z38BZ0FZzLhEdVBVNUQ5kIx9N9DokmGEE7ZCiQYTjp_Sq2IChThDpxqGMQ"
         ],
         "playstore": {
           "categories": [
-            "Adventure",
+            "Action",
             "Role Playing",
             "Casual"
           ],
-          "score": 3.68,
-          "downloadCount": 37323184
+          "score": 4.3,
+          "downloadCount": 158135
         }
       }
     ]
